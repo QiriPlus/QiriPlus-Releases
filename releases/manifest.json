@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T09:07:13Z",
+  "updatedAt": "2026-12-12T09:30:42Z",
   "android": {
     "stable": {
       "latest": {
@@ -19,12 +19,12 @@
     "beta": {
       "latest": {
         "versionName": "2.9.14",
-        "versionCode": 115,
-        "sha256": "afc73fec0988aaa982e13d3b395d9bfeb93726ff37ff89125d87e82d446b50fa",
-        "fileSize": 5503163,
+        "versionCode": 116,
+        "sha256": "42b6f25ca71ea2c486952d6f2376e17650e8630135436f8baa889f6316b52aec",
+        "fileSize": 5503151,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk",
-        "changelog": "Qiri+ v2.9.14 (Build 115) · 测试版 · commit e1d58a714e87",
-        "publishedAt": "2026-12-12T09:07:13Z"
+        "changelog": "Qiri+ v2.9.14 (Build 116) · 测试版 · commit e6dd53b7d68f",
+        "publishedAt": "2026-12-12T09:30:42Z"
       },
       "minSupportedVersionName": "",
       "minSupportedVersionCode": 0,
