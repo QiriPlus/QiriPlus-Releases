@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 2,
+  "updatedAt": "2026-12-10",
+  "cdnBase": "https://cdn.jsdelivr.net/gh/QiriPlus/QiriPlus-Releases@main/models",
+  "defaultModelKey": "arrizo8",
+  "models": {
+    "arrizo8": {
+      "key": "arrizo8",
+      "displayName": "艾瑞泽8",
+      "bodyType": "sedan",
+      "file": "arrizo8.glb",
+      "version": 2,
+      "rigSchemaVersion": 2,
+      "sha256": "57f05f4238bdd7b40da38793c28e092acc05f37f8ddd0d908c490aff11caf736",
+      "sizeBytes": 16283656,
+      "targetLength": 4.78,
+      "wheelbase": 2.79,
+      "yawOffset": 0,
+      "aliases": [
+        "艾瑞泽8",
+        "arrizo8",
+        "arrizo 8",
+        "m1e",
+        "a8"
+      ]
+    }
+  }
+}
