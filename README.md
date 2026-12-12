@@ -8,7 +8,7 @@ This public repository hosts:
    - APK/IPA binaries are never committed to Git history.
 2. **Release Metadata & Forced-Update Manifest (`releases/manifest.json`)**:
    - Tracks per-platform (`android`, `ios`) and per-channel (`stable`, `beta`) `latest` build metadata (`versionName`, `versionCode`, `sha256`, `fileSize`, `downloadUrl`, `changelog`, `publishedAt`).
-   - Controls forced vs. optional updates via `minSupportedVersionCode` (any client with `versionCode < minSupportedVersionCode` must force-update directly to `latest`; clients at or above `minSupportedVersionCode` receive an optional update prompt) and optional `forceUpdateNotice`.
+   - Controls forced vs. optional updates via `(minSupportedVersionName, minSupportedVersionCode)` tuple comparison (SemVer `versionName` compared first, tie-broken by `versionCode`; any client older than the minimum supported tuple must force-update directly to `latest`, while newer clients receive an optional update prompt) and optional `forceUpdateNotice`.
    - Automatically updated by CI workflows on each release without committing binaries.
 3. **3D Vehicle Models (`models/`)**:
    - Served via jsDelivr / Fastly / GitHub Raw (`models/manifest.json` + `.glb` vehicle models).
