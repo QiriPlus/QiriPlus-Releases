@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-12T07:30:00Z",
+  "android": {
+    "stable": {
+      "latest": {
+        "versionName": "2.9.14",
+        "versionCode": 101,
+        "sha256": "",
+        "fileSize": 0,
+        "downloadUrl": "",
+        "changelog": "",
+        "publishedAt": "2026-12-12T07:30:00Z"
+      },
+      "minSupportedVersionCode": 0,
+      "forceUpdateNotice": ""
+    },
+    "beta": {
+      "latest": {
+        "versionName": "2.9.14",
+        "versionCode": 101,
+        "sha256": "",
+        "fileSize": 0,
+        "downloadUrl": "",
+        "changelog": "",
+        "publishedAt": "2026-12-12T07:30:00Z"
+      },
+      "minSupportedVersionCode": 0,
+      "forceUpdateNotice": ""
+    }
+  },
+  "ios": {
+    "stable": {
+      "latest": {
+        "versionName": "2.9.14",
+        "versionCode": 101,
+        "sha256": "",
+        "fileSize": 0,
+        "downloadUrl": "",
+        "changelog": "",
+        "publishedAt": "2026-12-12T07:30:00Z"
+      },
+      "minSupportedVersionCode": 0,
+      "forceUpdateNotice": ""
+    },
+    "beta": {
+      "latest": {
+        "versionName": "2.9.14",
+        "versionCode": 101,
+        "sha256": "",
+        "fileSize": 0,
+        "downloadUrl": "",
+        "changelog": "",
+        "publishedAt": "2026-12-12T07:30:00Z"
+      },
+      "minSupportedVersionCode": 0,
+      "forceUpdateNotice": ""
+    }
+  }
+}
