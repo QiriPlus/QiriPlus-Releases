@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-13",
   "cdnBase": "https://cdn.jsdelivr.net/gh/QiriPlus/QiriPlus-Releases@main/models",
   "defaultModelKey": "arrizo8",
   "models": {
@@ -16,12 +16,43 @@
       "targetLength": 4.78,
       "wheelbase": 2.79,
       "yawOffset": 0,
+      "vehicleCodes": [],
+      "vehicleTypeIds": [],
+      "seriesCodes": [
+        "M1E"
+      ],
       "aliases": [
         "艾瑞泽8",
         "arrizo8",
         "arrizo 8",
         "m1e",
         "a8"
+      ]
+    },
+    "tiggo8": {
+      "key": "tiggo8",
+      "displayName": "瑞虎8",
+      "bodyType": "suv",
+      "file": "tiggo8.glb",
+      "version": 1,
+      "rigSchemaVersion": 2,
+      "sha256": "62486e9c9f6f23160d72960712319df5c8f1956e79d22c053821fe8eb476631a",
+      "sizeBytes": 6385288,
+      "targetLength": 4.76,
+      "wheelbase": 2.72,
+      "yawOffset": 0,
+      "vehicleCodes": [],
+      "vehicleTypeIds": [],
+      "seriesCodes": [
+        "T1D",
+        "T1E"
+      ],
+      "aliases": [
+        "瑞虎8",
+        "tiggo8",
+        "tiggo 8",
+        "t1d",
+        "t1e"
       ]
     }
   }
