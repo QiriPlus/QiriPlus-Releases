@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T05:01:20Z",
+  "updatedAt": "2026-12-15T08:21:07Z",
   "android": {
     "stable": {
       "latest": {
         "versionName": "2.9.14",
-        "versionCode": 141,
-        "sha256": "5c888b0dbb02e2bc6f0ea5a80bdc458f4bbca1cbff1e755b661dace9918bc770",
-        "fileSize": 5520502,
+        "versionCode": 143,
+        "sha256": "2110560590215ee35296cf71b7518621e563b41e9f3421cae40a3693f7f508ba",
+        "fileSize": 5560047,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk",
         "downloadUrls": [
-          "https://cdn.statically.io/gh/QiriPlus/QiriPlus-Releases@c03748d83bd547a20e7ef87ecd5d5cfda01b2fe8/packages/android/stable/QiriPlus-release.apk",
-          "https://qiri.flik6.net/dl/android/stable/QiriPlus-release.apk?v=5c888b0d",
+          "https://cdn.statically.io/gh/QiriPlus/QiriPlus-Releases@9dd9999464c7d18a0b2f2805041ac644cbe4bf44/packages/android/stable/QiriPlus-release.apk",
+          "https://qiri.flik6.net/dl/android/stable/QiriPlus-release.apk?v=21105605",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk"
         ],
-        "changelog": "Qiri+ v2.9.14 (Build 141) · 稳定版 · commit 12a09b7badee",
-        "publishedAt": "2026-12-15T05:01:20Z"
+        "changelog": "Qiri+ v2.9.14 (Build 143) · 稳定版 · commit 184f356b25a0",
+        "publishedAt": "2026-12-15T08:21:07Z"
       },
       "minSupportedVersionName": "2.9.14",
       "minSupportedVersionCode": 141,
@@ -24,17 +24,17 @@
     "beta": {
       "latest": {
         "versionName": "2.9.14",
-        "versionCode": 141,
-        "sha256": "5c888b0dbb02e2bc6f0ea5a80bdc458f4bbca1cbff1e755b661dace9918bc770",
-        "fileSize": 5520502,
+        "versionCode": 143,
+        "sha256": "2110560590215ee35296cf71b7518621e563b41e9f3421cae40a3693f7f508ba",
+        "fileSize": 5560047,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk",
         "downloadUrls": [
-          "https://cdn.statically.io/gh/QiriPlus/QiriPlus-Releases@c03748d83bd547a20e7ef87ecd5d5cfda01b2fe8/packages/android/beta/QiriPlus-beta.apk",
-          "https://qiri.flik6.net/dl/android/beta/QiriPlus-beta.apk?v=5c888b0d",
+          "https://cdn.statically.io/gh/QiriPlus/QiriPlus-Releases@9dd9999464c7d18a0b2f2805041ac644cbe4bf44/packages/android/beta/QiriPlus-beta.apk",
+          "https://qiri.flik6.net/dl/android/beta/QiriPlus-beta.apk?v=21105605",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk"
         ],
-        "changelog": "Qiri+ v2.9.14 (Build 141) · 测试版（同步稳定版） · commit 12a09b7badee",
-        "publishedAt": "2026-12-15T05:01:20Z"
+        "changelog": "Qiri+ v2.9.14 (Build 143) · 测试版（同步稳定版） · commit 184f356b25a0",
+        "publishedAt": "2026-12-15T08:21:07Z"
       },
       "minSupportedVersionName": "2.9.14",
       "minSupportedVersionCode": 141,
@@ -45,16 +45,16 @@
     "stable": {
       "latest": {
         "versionName": "2.9.14",
-        "versionCode": 141,
-        "sha256": "e6dd23ec9175ae631d8d30f5ef71a6a504e7fba52abb39a69b56393249359371",
-        "fileSize": 27798962,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.14-141-unsigned.ipa",
+        "versionCode": 143,
+        "sha256": "fb943dc6b08bc969843dc4ef9068d76575a82029cf6d9b40a9141e565a3944ff",
+        "fileSize": 27995181,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.14-143-unsigned.ipa",
         "downloadUrls": [
-          "https://qiri.flik6.net/dl/ios/stable/QiriPlus-2.9.14-141-unsigned.ipa?v=e6dd23ec",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.14-141-unsigned.ipa"
+          "https://qiri.flik6.net/dl/ios/stable/QiriPlus-2.9.14-143-unsigned.ipa?v=fb943dc6",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.14-143-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.14 (Build 141) · 稳定版（未签名自签包） · commit 12a09b7badee",
-        "publishedAt": "2026-12-15T05:01:20Z"
+        "changelog": "Qiri+ iOS v2.9.14 (Build 143) · 稳定版（未签名自签包） · commit 184f356b25a0",
+        "publishedAt": "2026-12-15T08:21:07Z"
       },
       "minSupportedVersionName": "2.9.14",
       "minSupportedVersionCode": 141,
@@ -63,16 +63,16 @@
     "beta": {
       "latest": {
         "versionName": "2.9.14",
-        "versionCode": 141,
-        "sha256": "e6dd23ec9175ae631d8d30f5ef71a6a504e7fba52abb39a69b56393249359371",
-        "fileSize": 27798962,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.14-141-unsigned.ipa",
+        "versionCode": 143,
+        "sha256": "fb943dc6b08bc969843dc4ef9068d76575a82029cf6d9b40a9141e565a3944ff",
+        "fileSize": 27995181,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.14-143-unsigned.ipa",
         "downloadUrls": [
-          "https://qiri.flik6.net/dl/ios/beta/QiriPlus-2.9.14-141-unsigned.ipa?v=e6dd23ec",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.14-141-unsigned.ipa"
+          "https://qiri.flik6.net/dl/ios/beta/QiriPlus-2.9.14-143-unsigned.ipa?v=fb943dc6",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.14-143-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.14 (Build 141) · 测试版（同步稳定版 · 未签名自签包） · commit 12a09b7badee",
-        "publishedAt": "2026-12-15T05:01:20Z"
+        "changelog": "Qiri+ iOS v2.9.14 (Build 143) · 测试版（同步稳定版 · 未签名自签包） · commit 184f356b25a0",
+        "publishedAt": "2026-12-15T08:21:07Z"
       },
       "minSupportedVersionName": "2.9.14",
       "minSupportedVersionCode": 141,
