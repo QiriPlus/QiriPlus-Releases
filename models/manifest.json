@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "updatedAt": "2026-12-13",
-  "cdnBase": "https://cdn.jsdelivr.net/gh/QiriPlus/QiriPlus-Releases@main/models",
+  "cdnBase": "https://cdn.statically.io/gh/QiriPlus/QiriPlus-Releases@main/models",
   "defaultModelKey": "arrizo8",
   "models": {
     "arrizo8": {

@@ -1,80 +1,82 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T04:14:42Z",
+  "updatedAt": "2026-12-15T04:42:10Z",
   "android": {
     "stable": {
       "latest": {
         "versionName": "2.9.14",
-        "versionCode": 137,
-        "sha256": "29737d1e29b1790aaddad98d393c3f29b0be1fcec957170af78cba5f6fa646dd",
-        "fileSize": 5520506,
+        "versionCode": 139,
+        "sha256": "a2abe4f0bc19c5062e151e7491c30b2cb9edcb8fc7b9a5e111bce62952f37c0d",
+        "fileSize": 5520498,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk",
         "downloadUrls": [
-          "https://qiri.flik6.net/dl/android/stable/QiriPlus-release.apk?v=29737d1e",
+          "https://cdn.statically.io/gh/QiriPlus/QiriPlus-Releases@61e7fe998662d9cc4ada504f55382f696767a9bc/packages/android/stable/QiriPlus-release.apk",
+          "https://qiri.flik6.net/dl/android/stable/QiriPlus-release.apk?v=a2abe4f0",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk"
         ],
-        "changelog": "Qiri+ v2.9.14 (Build 137) · 稳定版 · commit 31e92684b265",
-        "publishedAt": "2026-12-14T04:14:42Z"
+        "changelog": "Qiri+ v2.9.14 (Build 139) · 稳定版 · commit be618aa8ab7f",
+        "publishedAt": "2026-12-15T04:42:10Z"
       },
-      "minSupportedVersionName": "",
-      "minSupportedVersionCode": 0,
-      "forceUpdateNotice": ""
+      "minSupportedVersionName": "2.9.14",
+      "minSupportedVersionCode": 139,
+      "forceUpdateNotice": "升级资源下载通道与定位服务，请更新至最新版本"
     },
     "beta": {
       "latest": {
         "versionName": "2.9.14",
-        "versionCode": 137,
-        "sha256": "29737d1e29b1790aaddad98d393c3f29b0be1fcec957170af78cba5f6fa646dd",
-        "fileSize": 5520506,
+        "versionCode": 139,
+        "sha256": "a2abe4f0bc19c5062e151e7491c30b2cb9edcb8fc7b9a5e111bce62952f37c0d",
+        "fileSize": 5520498,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk",
         "downloadUrls": [
-          "https://qiri.flik6.net/dl/android/beta/QiriPlus-beta.apk?v=29737d1e",
+          "https://cdn.statically.io/gh/QiriPlus/QiriPlus-Releases@61e7fe998662d9cc4ada504f55382f696767a9bc/packages/android/beta/QiriPlus-beta.apk",
+          "https://qiri.flik6.net/dl/android/beta/QiriPlus-beta.apk?v=a2abe4f0",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk"
         ],
-        "changelog": "Qiri+ v2.9.14 (Build 137) · 测试版（同步稳定版） · commit 31e92684b265",
-        "publishedAt": "2026-12-14T04:14:42Z"
+        "changelog": "Qiri+ v2.9.14 (Build 139) · 测试版（同步稳定版） · commit be618aa8ab7f",
+        "publishedAt": "2026-12-15T04:42:10Z"
       },
-      "minSupportedVersionName": "",
-      "minSupportedVersionCode": 0,
-      "forceUpdateNotice": ""
+      "minSupportedVersionName": "2.9.14",
+      "minSupportedVersionCode": 139,
+      "forceUpdateNotice": "升级资源下载通道与定位服务，请更新至最新版本"
     }
   },
   "ios": {
     "stable": {
       "latest": {
         "versionName": "2.9.14",
-        "versionCode": 137,
-        "sha256": "9072288217ad75d7f225f190dec2ad0bb067ca6883a960b7b14c7151b013c73f",
-        "fileSize": 27789191,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.14-137-unsigned.ipa",
+        "versionCode": 139,
+        "sha256": "7bda514953cc15764857d47b04073196cf90a38b6566a1a7c1a3e7269cc7b079",
+        "fileSize": 27798090,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.14-139-unsigned.ipa",
         "downloadUrls": [
-          "https://qiri.flik6.net/dl/ios/stable/QiriPlus-2.9.14-137-unsigned.ipa?v=90722882",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.14-137-unsigned.ipa"
+          "https://qiri.flik6.net/dl/ios/stable/QiriPlus-2.9.14-139-unsigned.ipa?v=7bda5149",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.14-139-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.14 (Build 137) · 稳定版（未签名自签包） · commit 31e92684b265",
-        "publishedAt": "2026-12-14T04:14:42Z"
+        "changelog": "Qiri+ iOS v2.9.14 (Build 139) · 稳定版（未签名自签包） · commit be618aa8ab7f",
+        "publishedAt": "2026-12-15T04:42:10Z"
       },
-      "minSupportedVersionName": "",
-      "minSupportedVersionCode": 0,
-      "forceUpdateNotice": ""
+      "minSupportedVersionName": "2.9.14",
+      "minSupportedVersionCode": 139,
+      "forceUpdateNotice": "升级资源下载通道与定位服务，请更新至最新版本"
     },
     "beta": {
       "latest": {
         "versionName": "2.9.14",
-        "versionCode": 137,
-        "sha256": "9072288217ad75d7f225f190dec2ad0bb067ca6883a960b7b14c7151b013c73f",
-        "fileSize": 27789191,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.14-137-unsigned.ipa",
+        "versionCode": 139,
+        "sha256": "7bda514953cc15764857d47b04073196cf90a38b6566a1a7c1a3e7269cc7b079",
+        "fileSize": 27798090,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.14-139-unsigned.ipa",
         "downloadUrls": [
-          "https://qiri.flik6.net/dl/ios/beta/QiriPlus-2.9.14-137-unsigned.ipa?v=90722882",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.14-137-unsigned.ipa"
+          "https://qiri.flik6.net/dl/ios/beta/QiriPlus-2.9.14-139-unsigned.ipa?v=7bda5149",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.14-139-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.14 (Build 137) · 测试版（同步稳定版 · 未签名自签包） · commit 31e92684b265",
-        "publishedAt": "2026-12-14T04:14:42Z"
+        "changelog": "Qiri+ iOS v2.9.14 (Build 139) · 测试版（同步稳定版 · 未签名自签包） · commit be618aa8ab7f",
+        "publishedAt": "2026-12-15T04:42:10Z"
       },
-      "minSupportedVersionName": "",
-      "minSupportedVersionCode": 0,
-      "forceUpdateNotice": ""
+      "minSupportedVersionName": "2.9.14",
+      "minSupportedVersionCode": 139,
+      "forceUpdateNotice": "升级资源下载通道与定位服务，请更新至最新版本"
     }
   }
 }
