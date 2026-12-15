@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T08:21:07Z",
+  "updatedAt": "2026-12-15T10:47:14Z",
   "android": {
     "stable": {
       "latest": {
@@ -10,7 +10,7 @@
         "fileSize": 5560047,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk",
         "downloadUrls": [
-          "https://cdn.statically.io/gh/QiriPlus/QiriPlus-Releases@9dd9999464c7d18a0b2f2805041ac644cbe4bf44/packages/android/stable/QiriPlus-release.apk",
+          "https://cdn.statically.io/gh/QiriPlus/QiriPlus-Releases@2386e2b48478258eb825fa2c17a87b9c3fce6334/packages/android/stable/QiriPlus-release.apk",
           "https://qiri.flik6.net/dl/android/stable/QiriPlus-release.apk?v=21105605",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk"
         ],
@@ -24,17 +24,17 @@
     "beta": {
       "latest": {
         "versionName": "2.9.14",
-        "versionCode": 143,
-        "sha256": "2110560590215ee35296cf71b7518621e563b41e9f3421cae40a3693f7f508ba",
-        "fileSize": 5560047,
+        "versionCode": 144,
+        "sha256": "7391d5180dac9ec63126ea2539e1b527c8f5119e2c24acd760a67dee28035768",
+        "fileSize": 5560057,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk",
         "downloadUrls": [
-          "https://cdn.statically.io/gh/QiriPlus/QiriPlus-Releases@9dd9999464c7d18a0b2f2805041ac644cbe4bf44/packages/android/beta/QiriPlus-beta.apk",
-          "https://qiri.flik6.net/dl/android/beta/QiriPlus-beta.apk?v=21105605",
+          "https://cdn.statically.io/gh/QiriPlus/QiriPlus-Releases@2386e2b48478258eb825fa2c17a87b9c3fce6334/packages/android/beta/QiriPlus-beta.apk",
+          "https://qiri.flik6.net/dl/android/beta/QiriPlus-beta.apk?v=7391d518",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk"
         ],
-        "changelog": "Qiri+ v2.9.14 (Build 143) · 测试版（同步稳定版） · commit 184f356b25a0",
-        "publishedAt": "2026-12-15T08:21:07Z"
+        "changelog": "Qiri+ v2.9.14 (Build 144) · 测试版 · commit 6c24de528148",
+        "publishedAt": "2026-12-15T10:47:14Z"
       },
       "minSupportedVersionName": "2.9.14",
       "minSupportedVersionCode": 141,
