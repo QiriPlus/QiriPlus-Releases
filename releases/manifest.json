@@ -1,80 +1,80 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T07:00:57Z",
+  "updatedAt": "2026-12-18T10:09:03Z",
   "android": {
     "stable": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150001,
-        "sha256": "9db0b8b83113825734dd69f4a09ee9a3fbd8ad09e7cba3c745d231e4288df745",
-        "fileSize": 5389058,
+        "versionCode": 209150002,
+        "sha256": "c56ab5d31722060fbb8463ea093f5bf8a99add7da8a7a9ab7ad4d6caaedd5ed0",
+        "fileSize": 5389584,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=9db0b8b8",
+          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=c56ab5d3",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk"
         ],
-        "changelog": "Qiri+ v2.9.15 (Build 209150001) · 稳定版 · commit c2a240f0fd8b",
-        "publishedAt": "2026-12-18T07:00:57Z"
+        "changelog": "Qiri+ v2.9.15 (Build 209150002) · 稳定版 · commit 81a6ed8c0b4c",
+        "publishedAt": "2026-12-18T10:09:03Z"
       },
       "minSupportedVersionName": "2.9.15",
-      "minSupportedVersionCode": 209150001,
-      "forceUpdateNotice": "修复无感进入远场误触发离车上锁及伴随设备断连冷却失效问题，并升级版本编号，请更新至 v2.9.15"
+      "minSupportedVersionCode": 209150002,
+      "forceUpdateNotice": "修复 3D 车模交互卡顿与冷启动入场掉帧，增强 iOS 自签证书桌面小组件兼容，请更新至 v2.9.15 (Build 209150002)"
     },
     "beta": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150001,
-        "sha256": "9db0b8b83113825734dd69f4a09ee9a3fbd8ad09e7cba3c745d231e4288df745",
-        "fileSize": 5389058,
+        "versionCode": 209150002,
+        "sha256": "c56ab5d31722060fbb8463ea093f5bf8a99add7da8a7a9ab7ad4d6caaedd5ed0",
+        "fileSize": 5389584,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=9db0b8b8",
+          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=c56ab5d3",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk"
         ],
-        "changelog": "Qiri+ v2.9.15 (Build 209150001) · 测试版（同步稳定版） · commit c2a240f0fd8b",
-        "publishedAt": "2026-12-18T07:00:57Z"
+        "changelog": "Qiri+ v2.9.15 (Build 209150002) · 测试版（同步稳定版） · commit 81a6ed8c0b4c",
+        "publishedAt": "2026-12-18T10:09:03Z"
       },
       "minSupportedVersionName": "2.9.15",
-      "minSupportedVersionCode": 209150001,
-      "forceUpdateNotice": "修复无感进入远场误触发离车上锁及伴随设备断连冷却失效问题，并升级版本编号，请更新至 v2.9.15"
+      "minSupportedVersionCode": 209150002,
+      "forceUpdateNotice": "修复 3D 车模交互卡顿与冷启动入场掉帧，增强 iOS 自签证书桌面小组件兼容，请更新至 v2.9.15 (Build 209150002)"
     }
   },
   "ios": {
     "stable": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150001,
-        "sha256": "d4188f00411de1880641e0df96bab81bc48eec9aa30622dcabb5303aed1efc97",
-        "fileSize": 28136408,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150001-unsigned.ipa",
+        "versionCode": 209150002,
+        "sha256": "a1ff1a2060848e627dbac7ffc0d9c9f266e0c83c5c11514f1ed0e115049785b9",
+        "fileSize": 28239703,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150002-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.15-209150001-unsigned.ipa?v=d4188f00",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150001-unsigned.ipa"
+          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.15-209150002-unsigned.ipa?v=a1ff1a20",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150002-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.15 (Build 209150001) · 稳定版（未签名自签包） · commit c2a240f0fd8b",
-        "publishedAt": "2026-12-18T07:00:57Z"
+        "changelog": "Qiri+ iOS v2.9.15 (Build 209150002) · 稳定版（未签名自签包） · commit 81a6ed8c0b4c",
+        "publishedAt": "2026-12-18T10:09:03Z"
       },
       "minSupportedVersionName": "2.9.15",
-      "minSupportedVersionCode": 209150001,
-      "forceUpdateNotice": "修复无感进入远场误触发离车上锁及伴随设备断连冷却失效问题，并升级版本编号，请更新至 v2.9.15"
+      "minSupportedVersionCode": 209150002,
+      "forceUpdateNotice": "修复 3D 车模交互卡顿与冷启动入场掉帧，增强 iOS 自签证书桌面小组件兼容，请更新至 v2.9.15 (Build 209150002)"
     },
     "beta": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150001,
-        "sha256": "d4188f00411de1880641e0df96bab81bc48eec9aa30622dcabb5303aed1efc97",
-        "fileSize": 28136408,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150001-unsigned.ipa",
+        "versionCode": 209150002,
+        "sha256": "a1ff1a2060848e627dbac7ffc0d9c9f266e0c83c5c11514f1ed0e115049785b9",
+        "fileSize": 28239703,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150002-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.15-209150001-unsigned.ipa?v=d4188f00",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150001-unsigned.ipa"
+          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.15-209150002-unsigned.ipa?v=a1ff1a20",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150002-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.15 (Build 209150001) · 测试版（同步稳定版 · 未签名自签包） · commit c2a240f0fd8b",
-        "publishedAt": "2026-12-18T07:00:57Z"
+        "changelog": "Qiri+ iOS v2.9.15 (Build 209150002) · 测试版（同步稳定版 · 未签名自签包） · commit 81a6ed8c0b4c",
+        "publishedAt": "2026-12-18T10:09:03Z"
       },
       "minSupportedVersionName": "2.9.15",
-      "minSupportedVersionCode": 209150001,
-      "forceUpdateNotice": "修复无感进入远场误触发离车上锁及伴随设备断连冷却失效问题，并升级版本编号，请更新至 v2.9.15"
+      "minSupportedVersionCode": 209150002,
+      "forceUpdateNotice": "修复 3D 车模交互卡顿与冷启动入场掉帧，增强 iOS 自签证书桌面小组件兼容，请更新至 v2.9.15 (Build 209150002)"
     }
   }
 }
