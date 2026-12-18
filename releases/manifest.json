@@ -1,80 +1,80 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T04:14:30Z",
+  "updatedAt": "2026-12-18T07:00:57Z",
   "android": {
     "stable": {
       "latest": {
-        "versionName": "2.9.14",
-        "versionCode": 209149999,
-        "sha256": "b9416a269d9973433df2998ec057fda8c4d3beba2db3f32483d2f84422aa927c",
-        "fileSize": 5389060,
+        "versionName": "2.9.15",
+        "versionCode": 209150001,
+        "sha256": "9db0b8b83113825734dd69f4a09ee9a3fbd8ad09e7cba3c745d231e4288df745",
+        "fileSize": 5389058,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=b9416a26",
+          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=9db0b8b8",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk"
         ],
-        "changelog": "Qiri+ v2.9.14 (Build 209149999) · 稳定版 · commit 422c350e8f22",
-        "publishedAt": "2026-12-18T04:14:30Z"
+        "changelog": "Qiri+ v2.9.15 (Build 209150001) · 稳定版 · commit c2a240f0fd8b",
+        "publishedAt": "2026-12-18T07:00:57Z"
       },
-      "minSupportedVersionName": "2.9.14",
-      "minSupportedVersionCode": 141,
-      "forceUpdateNotice": "修复 Apple Watch 启动网络提示并升级下载通道与定位服务，请更新至最新版本"
+      "minSupportedVersionName": "2.9.15",
+      "minSupportedVersionCode": 209150001,
+      "forceUpdateNotice": "修复无感进入远场误触发离车上锁及伴随设备断连冷却失效问题，并升级版本编号，请更新至 v2.9.15"
     },
     "beta": {
       "latest": {
-        "versionName": "2.9.14",
-        "versionCode": 209149999,
-        "sha256": "b9416a269d9973433df2998ec057fda8c4d3beba2db3f32483d2f84422aa927c",
-        "fileSize": 5389060,
+        "versionName": "2.9.15",
+        "versionCode": 209150001,
+        "sha256": "9db0b8b83113825734dd69f4a09ee9a3fbd8ad09e7cba3c745d231e4288df745",
+        "fileSize": 5389058,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=b9416a26",
+          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=9db0b8b8",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk"
         ],
-        "changelog": "Qiri+ v2.9.14 (Build 209149999) · 测试版（同步稳定版） · commit 422c350e8f22",
-        "publishedAt": "2026-12-18T04:14:30Z"
+        "changelog": "Qiri+ v2.9.15 (Build 209150001) · 测试版（同步稳定版） · commit c2a240f0fd8b",
+        "publishedAt": "2026-12-18T07:00:57Z"
       },
-      "minSupportedVersionName": "2.9.14",
-      "minSupportedVersionCode": 141,
-      "forceUpdateNotice": "修复 Apple Watch 启动网络提示并升级下载通道与定位服务，请更新至最新版本"
+      "minSupportedVersionName": "2.9.15",
+      "minSupportedVersionCode": 209150001,
+      "forceUpdateNotice": "修复无感进入远场误触发离车上锁及伴随设备断连冷却失效问题，并升级版本编号，请更新至 v2.9.15"
     }
   },
   "ios": {
     "stable": {
       "latest": {
-        "versionName": "2.9.14",
-        "versionCode": 209149999,
-        "sha256": "d57e96158ff778cbed49f1561154b87ccd6d30f63b14b4c9eaf0cff3f8a9de6c",
-        "fileSize": 28134421,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.14-209149999-unsigned.ipa",
+        "versionName": "2.9.15",
+        "versionCode": 209150001,
+        "sha256": "d4188f00411de1880641e0df96bab81bc48eec9aa30622dcabb5303aed1efc97",
+        "fileSize": 28136408,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150001-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.14-209149999-unsigned.ipa?v=d57e9615",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.14-209149999-unsigned.ipa"
+          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.15-209150001-unsigned.ipa?v=d4188f00",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150001-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.14 (Build 209149999) · 稳定版（未签名自签包） · commit 422c350e8f22",
-        "publishedAt": "2026-12-18T04:14:30Z"
+        "changelog": "Qiri+ iOS v2.9.15 (Build 209150001) · 稳定版（未签名自签包） · commit c2a240f0fd8b",
+        "publishedAt": "2026-12-18T07:00:57Z"
       },
-      "minSupportedVersionName": "2.9.14",
-      "minSupportedVersionCode": 141,
-      "forceUpdateNotice": "修复 Apple Watch 启动网络提示并升级下载通道与定位服务，请更新至最新版本"
+      "minSupportedVersionName": "2.9.15",
+      "minSupportedVersionCode": 209150001,
+      "forceUpdateNotice": "修复无感进入远场误触发离车上锁及伴随设备断连冷却失效问题，并升级版本编号，请更新至 v2.9.15"
     },
     "beta": {
       "latest": {
-        "versionName": "2.9.14",
-        "versionCode": 209149999,
-        "sha256": "d57e96158ff778cbed49f1561154b87ccd6d30f63b14b4c9eaf0cff3f8a9de6c",
-        "fileSize": 28134421,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.14-209149999-unsigned.ipa",
+        "versionName": "2.9.15",
+        "versionCode": 209150001,
+        "sha256": "d4188f00411de1880641e0df96bab81bc48eec9aa30622dcabb5303aed1efc97",
+        "fileSize": 28136408,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150001-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.14-209149999-unsigned.ipa?v=d57e9615",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.14-209149999-unsigned.ipa"
+          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.15-209150001-unsigned.ipa?v=d4188f00",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150001-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.14 (Build 209149999) · 测试版（同步稳定版 · 未签名自签包） · commit 422c350e8f22",
-        "publishedAt": "2026-12-18T04:14:30Z"
+        "changelog": "Qiri+ iOS v2.9.15 (Build 209150001) · 测试版（同步稳定版 · 未签名自签包） · commit c2a240f0fd8b",
+        "publishedAt": "2026-12-18T07:00:57Z"
       },
-      "minSupportedVersionName": "2.9.14",
-      "minSupportedVersionCode": 141,
-      "forceUpdateNotice": "修复 Apple Watch 启动网络提示并升级下载通道与定位服务，请更新至最新版本"
+      "minSupportedVersionName": "2.9.15",
+      "minSupportedVersionCode": 209150001,
+      "forceUpdateNotice": "修复无感进入远场误触发离车上锁及伴随设备断连冷却失效问题，并升级版本编号，请更新至 v2.9.15"
     }
   }
 }
