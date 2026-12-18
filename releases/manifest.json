@@ -1,80 +1,80 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T10:36:57Z",
+  "updatedAt": "2026-12-18T11:48:37Z",
   "android": {
     "stable": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150003,
-        "sha256": "f5228d00ea278b6bf2480ea20eb623b31f3ac973a0a9c00e0843b5afa1de6a07",
-        "fileSize": 5389569,
+        "versionCode": 209150004,
+        "sha256": "008b5b617b64d6ad11d43575513e6c9b232c810ab2d8631f28887c00f1a4ed86",
+        "fileSize": 5391648,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=f5228d00",
+          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=008b5b61",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk"
         ],
-        "changelog": "Qiri+ v2.9.15 (Build 209150003) · 稳定版 · commit 8f01a636f9ea",
-        "publishedAt": "2026-12-18T10:36:57Z"
+        "changelog": "Qiri+ v2.9.15 (Build 209150004) · 稳定版 · commit 4f18e6666587",
+        "publishedAt": "2026-12-18T11:48:37Z"
       },
       "minSupportedVersionName": "2.9.15",
-      "minSupportedVersionCode": 209150002,
-      "forceUpdateNotice": "修复 3D 车模交互卡顿、冷启动入场掉帧及 iOS 自签清后台反复核验/重复下载问题，请更新至 v2.9.15 (Build 209150003)"
+      "minSupportedVersionCode": 209150004,
+      "forceUpdateNotice": "优化桌面小组件 3D 模型清晰度，并修复售后更换蓝牙/T-Box 模块后无法连接问题，请立即更新至 v2.9.15 (Build 209150004)"
     },
     "beta": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150003,
-        "sha256": "f5228d00ea278b6bf2480ea20eb623b31f3ac973a0a9c00e0843b5afa1de6a07",
-        "fileSize": 5389569,
+        "versionCode": 209150004,
+        "sha256": "008b5b617b64d6ad11d43575513e6c9b232c810ab2d8631f28887c00f1a4ed86",
+        "fileSize": 5391648,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=f5228d00",
+          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=008b5b61",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk"
         ],
-        "changelog": "Qiri+ v2.9.15 (Build 209150003) · 测试版（同步稳定版） · commit 8f01a636f9ea",
-        "publishedAt": "2026-12-18T10:36:57Z"
+        "changelog": "Qiri+ v2.9.15 (Build 209150004) · 测试版（同步稳定版） · commit 4f18e6666587",
+        "publishedAt": "2026-12-18T11:48:37Z"
       },
       "minSupportedVersionName": "2.9.15",
-      "minSupportedVersionCode": 209150002,
-      "forceUpdateNotice": "修复 3D 车模交互卡顿、冷启动入场掉帧及 iOS 自签清后台反复核验/重复下载问题，请更新至 v2.9.15 (Build 209150003)"
+      "minSupportedVersionCode": 209150004,
+      "forceUpdateNotice": "优化桌面小组件 3D 模型清晰度，并修复售后更换蓝牙/T-Box 模块后无法连接问题，请立即更新至 v2.9.15 (Build 209150004)"
     }
   },
   "ios": {
     "stable": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150003,
-        "sha256": "98e444dd19bc2f6c1f6815e99db4a777e953f1d56488d41c0977e6fc66896a4d",
-        "fileSize": 28244900,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150003-unsigned.ipa",
+        "versionCode": 209150004,
+        "sha256": "031d22c5e22832c74c32f9f37afde8d50677d4642f0db7ae353b2a202a60b25f",
+        "fileSize": 28284110,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150004-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.15-209150003-unsigned.ipa?v=98e444dd",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150003-unsigned.ipa"
+          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.15-209150004-unsigned.ipa?v=031d22c5",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150004-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.15 (Build 209150003) · 稳定版（未签名自签包） · commit 8f01a636f9ea",
-        "publishedAt": "2026-12-18T10:36:57Z"
+        "changelog": "Qiri+ iOS v2.9.15 (Build 209150004) · 稳定版（未签名自签包） · commit 4f18e6666587",
+        "publishedAt": "2026-12-18T11:48:37Z"
       },
       "minSupportedVersionName": "2.9.15",
-      "minSupportedVersionCode": 209150002,
-      "forceUpdateNotice": "修复 3D 车模交互卡顿、冷启动入场掉帧及 iOS 自签清后台反复核验/重复下载问题，请更新至 v2.9.15 (Build 209150003)"
+      "minSupportedVersionCode": 209150004,
+      "forceUpdateNotice": "优化桌面小组件 3D 模型清晰度，并修复售后更换蓝牙/T-Box 模块后无法连接问题，请立即更新至 v2.9.15 (Build 209150004)"
     },
     "beta": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150003,
-        "sha256": "98e444dd19bc2f6c1f6815e99db4a777e953f1d56488d41c0977e6fc66896a4d",
-        "fileSize": 28244900,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150003-unsigned.ipa",
+        "versionCode": 209150004,
+        "sha256": "031d22c5e22832c74c32f9f37afde8d50677d4642f0db7ae353b2a202a60b25f",
+        "fileSize": 28284110,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150004-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.15-209150003-unsigned.ipa?v=98e444dd",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150003-unsigned.ipa"
+          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.15-209150004-unsigned.ipa?v=031d22c5",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150004-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.15 (Build 209150003) · 测试版（同步稳定版 · 未签名自签包） · commit 8f01a636f9ea",
-        "publishedAt": "2026-12-18T10:36:57Z"
+        "changelog": "Qiri+ iOS v2.9.15 (Build 209150004) · 测试版（同步稳定版 · 未签名自签包） · commit 4f18e6666587",
+        "publishedAt": "2026-12-18T11:48:37Z"
       },
       "minSupportedVersionName": "2.9.15",
-      "minSupportedVersionCode": 209150002,
-      "forceUpdateNotice": "修复 3D 车模交互卡顿、冷启动入场掉帧及 iOS 自签清后台反复核验/重复下载问题，请更新至 v2.9.15 (Build 209150003)"
+      "minSupportedVersionCode": 209150004,
+      "forceUpdateNotice": "优化桌面小组件 3D 模型清晰度，并修复售后更换蓝牙/T-Box 模块后无法连接问题，请立即更新至 v2.9.15 (Build 209150004)"
     }
   }
 }
