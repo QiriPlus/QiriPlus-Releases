@@ -1,80 +1,80 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T13:25:50Z",
+  "updatedAt": "2026-12-18T17:24:04Z",
   "android": {
     "stable": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150005,
-        "sha256": "75f7a34df4448b8206190d32ad4c9377160d1fe7c42512fa1107ea2dcb217dc6",
-        "fileSize": 5391664,
+        "versionCode": 209150006,
+        "sha256": "5f90e8d6147226864b4802a4ec084ce299c3ced5f0acfd43d9fd0ab2951a2c9b",
+        "fileSize": 5391652,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=75f7a34d",
+          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=5f90e8d6",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk"
         ],
-        "changelog": "Qiri+ v2.9.15 (Build 209150005) · 稳定版 · commit e2f5cc065bc0",
-        "publishedAt": "2026-12-18T13:25:50Z"
+        "changelog": "Qiri+ v2.9.15 (Build 209150006) · 稳定版 · commit 307ad22c0974",
+        "publishedAt": "2026-12-18T17:24:04Z"
       },
       "minSupportedVersionName": "2.9.15",
-      "minSupportedVersionCode": 209150005,
-      "forceUpdateNotice": "修复 iOS 蓝牙连接超时与切换后台掉登录问题，并完善运行日志与小组件文案，请立即更新至 v2.9.15 (Build 209150005)"
+      "minSupportedVersionCode": 209150006,
+      "forceUpdateNotice": "修复 iOS 蓝牙分包长写报错、首次配对码提示、奇瑞车系试连过滤与后台无感保活，请立即更新至 v2.9.15 (Build 209150006)"
     },
     "beta": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150005,
-        "sha256": "75f7a34df4448b8206190d32ad4c9377160d1fe7c42512fa1107ea2dcb217dc6",
-        "fileSize": 5391664,
+        "versionCode": 209150006,
+        "sha256": "5f90e8d6147226864b4802a4ec084ce299c3ced5f0acfd43d9fd0ab2951a2c9b",
+        "fileSize": 5391652,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=75f7a34d",
+          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=5f90e8d6",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk"
         ],
-        "changelog": "Qiri+ v2.9.15 (Build 209150005) · 测试版（同步稳定版） · commit e2f5cc065bc0",
-        "publishedAt": "2026-12-18T13:25:50Z"
+        "changelog": "Qiri+ v2.9.15 (Build 209150006) · 测试版（同步稳定版） · commit 307ad22c0974",
+        "publishedAt": "2026-12-18T17:24:04Z"
       },
       "minSupportedVersionName": "2.9.15",
-      "minSupportedVersionCode": 209150005,
-      "forceUpdateNotice": "修复 iOS 蓝牙连接超时与切换后台掉登录问题，并完善运行日志与小组件文案，请立即更新至 v2.9.15 (Build 209150005)"
+      "minSupportedVersionCode": 209150006,
+      "forceUpdateNotice": "修复 iOS 蓝牙分包长写报错、首次配对码提示、奇瑞车系试连过滤与后台无感保活，请立即更新至 v2.9.15 (Build 209150006)"
     }
   },
   "ios": {
     "stable": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150005,
-        "sha256": "b9e9585d226ffefac64e324794197ad94d088c79e3538816f725b5609dbcac7b",
-        "fileSize": 28298873,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150005-unsigned.ipa",
+        "versionCode": 209150006,
+        "sha256": "02fb2a0db27ab5ba4a8a9d8eaa53fe992746b646bfc8c2ba7394abf437b92ce8",
+        "fileSize": 28329412,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150006-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.15-209150005-unsigned.ipa?v=b9e9585d",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150005-unsigned.ipa"
+          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.15-209150006-unsigned.ipa?v=02fb2a0d",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150006-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.15 (Build 209150005) · 稳定版（未签名自签包） · commit e2f5cc065bc0",
-        "publishedAt": "2026-12-18T13:25:50Z"
+        "changelog": "Qiri+ iOS v2.9.15 (Build 209150006) · 稳定版（未签名自签包） · commit 307ad22c0974",
+        "publishedAt": "2026-12-18T17:24:04Z"
       },
       "minSupportedVersionName": "2.9.15",
-      "minSupportedVersionCode": 209150005,
-      "forceUpdateNotice": "修复 iOS 蓝牙连接超时与切换后台掉登录问题，并完善运行日志与小组件文案，请立即更新至 v2.9.15 (Build 209150005)"
+      "minSupportedVersionCode": 209150006,
+      "forceUpdateNotice": "修复 iOS 蓝牙分包长写报错、首次配对码提示、奇瑞车系试连过滤与后台无感保活，请立即更新至 v2.9.15 (Build 209150006)"
     },
     "beta": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150005,
-        "sha256": "b9e9585d226ffefac64e324794197ad94d088c79e3538816f725b5609dbcac7b",
-        "fileSize": 28298873,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150005-unsigned.ipa",
+        "versionCode": 209150006,
+        "sha256": "02fb2a0db27ab5ba4a8a9d8eaa53fe992746b646bfc8c2ba7394abf437b92ce8",
+        "fileSize": 28329412,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150006-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.15-209150005-unsigned.ipa?v=b9e9585d",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150005-unsigned.ipa"
+          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.15-209150006-unsigned.ipa?v=02fb2a0d",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150006-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.15 (Build 209150005) · 测试版（同步稳定版 · 未签名自签包） · commit e2f5cc065bc0",
-        "publishedAt": "2026-12-18T13:25:50Z"
+        "changelog": "Qiri+ iOS v2.9.15 (Build 209150006) · 测试版（同步稳定版 · 未签名自签包） · commit 307ad22c0974",
+        "publishedAt": "2026-12-18T17:24:04Z"
       },
       "minSupportedVersionName": "2.9.15",
-      "minSupportedVersionCode": 209150005,
-      "forceUpdateNotice": "修复 iOS 蓝牙连接超时与切换后台掉登录问题，并完善运行日志与小组件文案，请立即更新至 v2.9.15 (Build 209150005)"
+      "minSupportedVersionCode": 209150006,
+      "forceUpdateNotice": "修复 iOS 蓝牙分包长写报错、首次配对码提示、奇瑞车系试连过滤与后台无感保活，请立即更新至 v2.9.15 (Build 209150006)"
     }
   }
 }
