@@ -1,80 +1,80 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T11:48:37Z",
+  "updatedAt": "2026-12-18T13:25:50Z",
   "android": {
     "stable": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150004,
-        "sha256": "008b5b617b64d6ad11d43575513e6c9b232c810ab2d8631f28887c00f1a4ed86",
-        "fileSize": 5391648,
+        "versionCode": 209150005,
+        "sha256": "75f7a34df4448b8206190d32ad4c9377160d1fe7c42512fa1107ea2dcb217dc6",
+        "fileSize": 5391664,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=008b5b61",
+          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=75f7a34d",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk"
         ],
-        "changelog": "Qiri+ v2.9.15 (Build 209150004) · 稳定版 · commit 4f18e6666587",
-        "publishedAt": "2026-12-18T11:48:37Z"
+        "changelog": "Qiri+ v2.9.15 (Build 209150005) · 稳定版 · commit e2f5cc065bc0",
+        "publishedAt": "2026-12-18T13:25:50Z"
       },
       "minSupportedVersionName": "2.9.15",
-      "minSupportedVersionCode": 209150004,
-      "forceUpdateNotice": "优化桌面小组件 3D 模型清晰度，并修复售后更换蓝牙/T-Box 模块后无法连接问题，请立即更新至 v2.9.15 (Build 209150004)"
+      "minSupportedVersionCode": 209150005,
+      "forceUpdateNotice": "修复 iOS 蓝牙连接超时与切换后台掉登录问题，并完善运行日志与小组件文案，请立即更新至 v2.9.15 (Build 209150005)"
     },
     "beta": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150004,
-        "sha256": "008b5b617b64d6ad11d43575513e6c9b232c810ab2d8631f28887c00f1a4ed86",
-        "fileSize": 5391648,
+        "versionCode": 209150005,
+        "sha256": "75f7a34df4448b8206190d32ad4c9377160d1fe7c42512fa1107ea2dcb217dc6",
+        "fileSize": 5391664,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=008b5b61",
+          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=75f7a34d",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk"
         ],
-        "changelog": "Qiri+ v2.9.15 (Build 209150004) · 测试版（同步稳定版） · commit 4f18e6666587",
-        "publishedAt": "2026-12-18T11:48:37Z"
+        "changelog": "Qiri+ v2.9.15 (Build 209150005) · 测试版（同步稳定版） · commit e2f5cc065bc0",
+        "publishedAt": "2026-12-18T13:25:50Z"
       },
       "minSupportedVersionName": "2.9.15",
-      "minSupportedVersionCode": 209150004,
-      "forceUpdateNotice": "优化桌面小组件 3D 模型清晰度，并修复售后更换蓝牙/T-Box 模块后无法连接问题，请立即更新至 v2.9.15 (Build 209150004)"
+      "minSupportedVersionCode": 209150005,
+      "forceUpdateNotice": "修复 iOS 蓝牙连接超时与切换后台掉登录问题，并完善运行日志与小组件文案，请立即更新至 v2.9.15 (Build 209150005)"
     }
   },
   "ios": {
     "stable": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150004,
-        "sha256": "031d22c5e22832c74c32f9f37afde8d50677d4642f0db7ae353b2a202a60b25f",
-        "fileSize": 28284110,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150004-unsigned.ipa",
+        "versionCode": 209150005,
+        "sha256": "b9e9585d226ffefac64e324794197ad94d088c79e3538816f725b5609dbcac7b",
+        "fileSize": 28298873,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150005-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.15-209150004-unsigned.ipa?v=031d22c5",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150004-unsigned.ipa"
+          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.15-209150005-unsigned.ipa?v=b9e9585d",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150005-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.15 (Build 209150004) · 稳定版（未签名自签包） · commit 4f18e6666587",
-        "publishedAt": "2026-12-18T11:48:37Z"
+        "changelog": "Qiri+ iOS v2.9.15 (Build 209150005) · 稳定版（未签名自签包） · commit e2f5cc065bc0",
+        "publishedAt": "2026-12-18T13:25:50Z"
       },
       "minSupportedVersionName": "2.9.15",
-      "minSupportedVersionCode": 209150004,
-      "forceUpdateNotice": "优化桌面小组件 3D 模型清晰度，并修复售后更换蓝牙/T-Box 模块后无法连接问题，请立即更新至 v2.9.15 (Build 209150004)"
+      "minSupportedVersionCode": 209150005,
+      "forceUpdateNotice": "修复 iOS 蓝牙连接超时与切换后台掉登录问题，并完善运行日志与小组件文案，请立即更新至 v2.9.15 (Build 209150005)"
     },
     "beta": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150004,
-        "sha256": "031d22c5e22832c74c32f9f37afde8d50677d4642f0db7ae353b2a202a60b25f",
-        "fileSize": 28284110,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150004-unsigned.ipa",
+        "versionCode": 209150005,
+        "sha256": "b9e9585d226ffefac64e324794197ad94d088c79e3538816f725b5609dbcac7b",
+        "fileSize": 28298873,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150005-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.15-209150004-unsigned.ipa?v=031d22c5",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150004-unsigned.ipa"
+          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.15-209150005-unsigned.ipa?v=b9e9585d",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150005-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.15 (Build 209150004) · 测试版（同步稳定版 · 未签名自签包） · commit 4f18e6666587",
-        "publishedAt": "2026-12-18T11:48:37Z"
+        "changelog": "Qiri+ iOS v2.9.15 (Build 209150005) · 测试版（同步稳定版 · 未签名自签包） · commit e2f5cc065bc0",
+        "publishedAt": "2026-12-18T13:25:50Z"
       },
       "minSupportedVersionName": "2.9.15",
-      "minSupportedVersionCode": 209150004,
-      "forceUpdateNotice": "优化桌面小组件 3D 模型清晰度，并修复售后更换蓝牙/T-Box 模块后无法连接问题，请立即更新至 v2.9.15 (Build 209150004)"
+      "minSupportedVersionCode": 209150005,
+      "forceUpdateNotice": "修复 iOS 蓝牙连接超时与切换后台掉登录问题，并完善运行日志与小组件文案，请立即更新至 v2.9.15 (Build 209150005)"
     }
   }
 }
