@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T05:47:30Z",
+  "updatedAt": "2026-12-19T08:17:20Z",
   "android": {
     "stable": {
       "latest": {
@@ -18,7 +18,18 @@
       },
       "minSupportedVersionName": "2.9.15",
       "minSupportedVersionCode": 209150006,
-      "forceUpdateNotice": "修复 iOS 蓝牙分包长写报错、首次配对码提示、奇瑞车系试连过滤与后台无感保活，请立即更新至 v2.9.15 (Build 209150006)"
+      "forceUpdateNotice": "修复 iOS 蓝牙分包长写报错、首次配对码提示、奇瑞车系试连过滤与后台无感保活，请立即更新至 v2.9.15 (Build 209150006)",
+      "versionName": "2.9.15",
+      "versionCode": 209150008,
+      "publishedAt": "2026-12-19T08:17:20Z",
+      "releaseNotes": "• 修复蓝牙刚连接唤醒时首帧误报「续航低」的问题\n• 调整「珍珠白」车漆色彩为更柔和的 #99A29F\n• 新增车速/档位与行驶态诊断日志，本地日志扩容至 16 MB",
+      "sha256": "527fac646d0d0acf694592fd9ab92403b4de7701fab969d5a3109afe5619523c",
+      "fileSize": 5430063,
+      "fileName": "QiriPlus-release.apk",
+      "downloadUrl": "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=527fac64",
+      "fallbackUrls": [
+        "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk"
+      ]
     },
     "beta": {
       "latest": {
@@ -36,7 +47,18 @@
       },
       "minSupportedVersionName": "2.9.15",
       "minSupportedVersionCode": 209150006,
-      "forceUpdateNotice": "修复 iOS 蓝牙分包长写报错、首次配对码提示、奇瑞车系试连过滤与后台无感保活，请立即更新至 v2.9.15 (Build 209150006)"
+      "forceUpdateNotice": "修复 iOS 蓝牙分包长写报错、首次配对码提示、奇瑞车系试连过滤与后台无感保活，请立即更新至 v2.9.15 (Build 209150006)",
+      "versionName": "2.9.15",
+      "versionCode": 209150008,
+      "publishedAt": "2026-12-19T08:17:20Z",
+      "releaseNotes": "• 修复蓝牙刚连接唤醒时首帧误报「续航低」的问题\n• 调整「珍珠白」车漆色彩为更柔和的 #99A29F\n• 新增车速/档位与行驶态诊断日志，本地日志扩容至 16 MB",
+      "sha256": "527fac646d0d0acf694592fd9ab92403b4de7701fab969d5a3109afe5619523c",
+      "fileSize": 5430063,
+      "fileName": "QiriPlus-beta.apk",
+      "downloadUrl": "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=527fac64",
+      "fallbackUrls": [
+        "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk"
+      ]
     }
   },
   "ios": {
@@ -56,7 +78,18 @@
       },
       "minSupportedVersionName": "2.9.15",
       "minSupportedVersionCode": 209150006,
-      "forceUpdateNotice": "修复 iOS 蓝牙分包长写报错、首次配对码提示、奇瑞车系试连过滤与后台无感保活，请立即更新至 v2.9.15 (Build 209150006)"
+      "forceUpdateNotice": "修复 iOS 蓝牙分包长写报错、首次配对码提示、奇瑞车系试连过滤与后台无感保活，请立即更新至 v2.9.15 (Build 209150006)",
+      "versionName": "2.9.15",
+      "versionCode": 209150008,
+      "publishedAt": "2026-12-19T08:17:20Z",
+      "releaseNotes": "• 修复蓝牙刚连接唤醒时首帧误报「续航低」的问题\n• 调整「珍珠白」车漆色彩为更柔和的 #99A29F\n• 新增车速/档位与行驶态诊断日志，本地日志扩容至 16 MB",
+      "sha256": "1fd1a8319c33644d5782a84c19a9b681a1cadc899d68b2de781a2285a1daee5e",
+      "fileSize": 28543092,
+      "fileName": "QiriPlus-2.9.15-209150008-unsigned.ipa",
+      "downloadUrl": "https://dl.flik6.net/ios/stable/QiriPlus-2.9.15-209150008-unsigned.ipa?v=1fd1a831",
+      "fallbackUrls": [
+        "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150008-unsigned.ipa"
+      ]
     },
     "beta": {
       "latest": {
@@ -74,7 +107,18 @@
       },
       "minSupportedVersionName": "2.9.15",
       "minSupportedVersionCode": 209150006,
-      "forceUpdateNotice": "修复 iOS 蓝牙分包长写报错、首次配对码提示、奇瑞车系试连过滤与后台无感保活，请立即更新至 v2.9.15 (Build 209150006)"
+      "forceUpdateNotice": "修复 iOS 蓝牙分包长写报错、首次配对码提示、奇瑞车系试连过滤与后台无感保活，请立即更新至 v2.9.15 (Build 209150006)",
+      "versionName": "2.9.15",
+      "versionCode": 209150008,
+      "publishedAt": "2026-12-19T08:17:20Z",
+      "releaseNotes": "• 修复蓝牙刚连接唤醒时首帧误报「续航低」的问题\n• 调整「珍珠白」车漆色彩为更柔和的 #99A29F\n• 新增车速/档位与行驶态诊断日志，本地日志扩容至 16 MB",
+      "sha256": "1fd1a8319c33644d5782a84c19a9b681a1cadc899d68b2de781a2285a1daee5e",
+      "fileSize": 28543092,
+      "fileName": "QiriPlus-2.9.15-209150008-unsigned.ipa",
+      "downloadUrl": "https://dl.flik6.net/ios/beta/QiriPlus-2.9.15-209150008-unsigned.ipa?v=1fd1a831",
+      "fallbackUrls": [
+        "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150008-unsigned.ipa"
+      ]
     }
   }
 }
