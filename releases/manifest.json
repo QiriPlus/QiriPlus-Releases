@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T16:31:15Z",
+  "updatedAt": "2026-12-19T17:59:18Z",
   "android": {
     "stable": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150012,
-        "sha256": "831987f822e965969b7d52e86b925f24c38f21ee2be7f0f0cb84525ad6338228",
-        "fileSize": 5464681,
+        "versionCode": 209150015,
+        "sha256": "ae3e722a882c63ac8309674b9c51b7b07c9474dc2ba7e78b151930ca5cb75c1e",
+        "fileSize": 5465775,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=831987f8",
+          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=ae3e722a",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk"
         ],
-        "changelog": "Qiri+ v2.9.15 (Build 209150012) · 稳定版 · 修复 3D 云端热更重载与熔断误判、在「关于 Qiri+」新增 3D 场景状态展示与一键手动同步，内置 3.0x 高清锐化与 3 款新入场动画 · commit de81e730eebe",
-        "publishedAt": "2026-12-19T16:31:15Z"
+        "changelog": "Qiri+ v2.9.15 (Build 209150015) · 稳定版 · 修复云端远程控制与蓝牙冷唤醒瞬间误报「续航低 / 剩余油量 --% / 油耗 0.0 L」（统一两层字段保护与 6s 时序确认），同步内置「侧方停车」「车头入库」「倒车出库」3 款真实泊车 3D 入场动画 · commit b01333d0129f",
+        "publishedAt": "2026-12-19T17:59:18Z"
       },
       "minSupportedVersionName": "2.9.15",
       "minSupportedVersionCode": 209150010,
@@ -23,16 +23,16 @@
     "beta": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150012,
-        "sha256": "831987f822e965969b7d52e86b925f24c38f21ee2be7f0f0cb84525ad6338228",
-        "fileSize": 5464681,
+        "versionCode": 209150015,
+        "sha256": "ae3e722a882c63ac8309674b9c51b7b07c9474dc2ba7e78b151930ca5cb75c1e",
+        "fileSize": 5465775,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=831987f8",
+          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=ae3e722a",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk"
         ],
-        "changelog": "Qiri+ v2.9.15 (Build 209150012) · 测试版（同步稳定版） · 修复 3D 云端热更重载与熔断误判、在「关于 Qiri+」新增 3D 场景状态展示与一键手动同步，内置 3.0x 高清锐化与 3 款新入场动画 · commit de81e730eebe",
-        "publishedAt": "2026-12-19T16:31:15Z"
+        "changelog": "Qiri+ v2.9.15 (Build 209150015) · 测试版（同步稳定版） · 修复云端远程控制与蓝牙冷唤醒瞬间误报「续航低 / 剩余油量 --% / 油耗 0.0 L」（统一两层字段保护与 6s 时序确认），同步内置「侧方停车」「车头入库」「倒车出库」3 款真实泊车 3D 入场动画 · commit b01333d0129f",
+        "publishedAt": "2026-12-19T17:59:18Z"
       },
       "minSupportedVersionName": "2.9.15",
       "minSupportedVersionCode": 209150010,
@@ -43,16 +43,16 @@
     "stable": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150012,
-        "sha256": "2535940df04b710771d077c3fd5a8e0f9ace765d9adf64e749b10f0329305bf2",
-        "fileSize": 28653257,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150012-unsigned.ipa",
+        "versionCode": 209150015,
+        "sha256": "f702b87c07fef70aaf21db0433d89b19f8c12c51860b323114bfe7fd067f7f26",
+        "fileSize": 28670676,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150015-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.15-209150012-unsigned.ipa?v=2535940d",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150012-unsigned.ipa"
+          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.15-209150015-unsigned.ipa?v=f702b87c",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150015-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.15 (Build 209150012) · 稳定版（未签名自签包） · 修复 3D 云端热更重载与熔断误判、在「关于 Qiri+」新增 3D 场景状态展示与一键手动同步，内置 3.0x 高清锐化与 3 款新入场动画 · commit de81e730eebe",
-        "publishedAt": "2026-12-19T16:31:15Z"
+        "changelog": "Qiri+ iOS v2.9.15 (Build 209150015) · 稳定版（未签名自签包） · 修复云端远程控制与蓝牙冷唤醒瞬间误报「续航低 / 剩余油量 --% / 油耗 0.0 L」（统一两层字段保护与 6s 时序确认），同步内置「侧方停车」「车头入库」「倒车出库」3 款真实泊车 3D 入场动画 · commit b01333d0129f",
+        "publishedAt": "2026-12-19T17:59:18Z"
       },
       "minSupportedVersionName": "2.9.15",
       "minSupportedVersionCode": 209150010,
@@ -61,16 +61,16 @@
     "beta": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150012,
-        "sha256": "2535940df04b710771d077c3fd5a8e0f9ace765d9adf64e749b10f0329305bf2",
-        "fileSize": 28653257,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150012-unsigned.ipa",
+        "versionCode": 209150015,
+        "sha256": "f702b87c07fef70aaf21db0433d89b19f8c12c51860b323114bfe7fd067f7f26",
+        "fileSize": 28670676,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150015-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.15-209150012-unsigned.ipa?v=2535940d",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150012-unsigned.ipa"
+          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.15-209150015-unsigned.ipa?v=f702b87c",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150015-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.15 (Build 209150012) · 测试版（同步稳定版 · 未签名自签包） · 修复 3D 云端热更重载与熔断误判、在「关于 Qiri+」新增 3D 场景状态展示与一键手动同步，内置 3.0x 高清锐化与 3 款新入场动画 · commit de81e730eebe",
-        "publishedAt": "2026-12-19T16:31:15Z"
+        "changelog": "Qiri+ iOS v2.9.15 (Build 209150015) · 测试版（同步稳定版 · 未签名自签包） · 修复云端远程控制与蓝牙冷唤醒瞬间误报「续航低 / 剩余油量 --% / 油耗 0.0 L」（统一两层字段保护与 6s 时序确认），同步内置「侧方停车」「车头入库」「倒车出库」3 款真实泊车 3D 入场动画 · commit b01333d0129f",
+        "publishedAt": "2026-12-19T17:59:18Z"
       },
       "minSupportedVersionName": "2.9.15",
       "minSupportedVersionCode": 209150010,
