@@ -1,124 +1,80 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T08:17:20Z",
+  "updatedAt": "2026-12-19T08:19:04Z",
   "android": {
     "stable": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150007,
-        "sha256": "9d5e2d3db99219e693f94094b03b137434adbc34e3f82c7c77e23aa6ff13078c",
-        "fileSize": 5430061,
+        "versionCode": 209150008,
+        "sha256": "527fac646d0d0acf694592fd9ab92403b4de7701fab969d5a3109afe5619523c",
+        "fileSize": 5430063,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=9d5e2d3d",
+          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=527fac64",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk"
         ],
-        "changelog": "Qiri+ v2.9.15 (Build 209150007) · 稳定版 · 首页快捷车控栏拖拽定制、桌面小组件同步与锁车/解锁合并、按 VIN 编辑车辆颜色 · commit f01b570e39c0",
-        "publishedAt": "2026-12-19T05:47:30Z"
+        "changelog": "Qiri+ v2.9.15 (Build 209150008) · 稳定版 · 修复蓝牙冷唤醒首帧误报续航低、优化珍珠白车漆(#99A29F)、新增车速/档位诊断日志与16MB本地日志扩容 · commit e765cb9fe1f9",
+        "publishedAt": "2026-12-19T08:19:04Z"
       },
       "minSupportedVersionName": "2.9.15",
       "minSupportedVersionCode": 209150006,
-      "forceUpdateNotice": "修复 iOS 蓝牙分包长写报错、首次配对码提示、奇瑞车系试连过滤与后台无感保活，请立即更新至 v2.9.15 (Build 209150006)",
-      "versionName": "2.9.15",
-      "versionCode": 209150008,
-      "publishedAt": "2026-12-19T08:17:20Z",
-      "releaseNotes": "• 修复蓝牙刚连接唤醒时首帧误报「续航低」的问题\n• 调整「珍珠白」车漆色彩为更柔和的 #99A29F\n• 新增车速/档位与行驶态诊断日志，本地日志扩容至 16 MB",
-      "sha256": "527fac646d0d0acf694592fd9ab92403b4de7701fab969d5a3109afe5619523c",
-      "fileSize": 5430063,
-      "fileName": "QiriPlus-release.apk",
-      "downloadUrl": "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=527fac64",
-      "fallbackUrls": [
-        "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk"
-      ]
+      "forceUpdateNotice": "修复 iOS 蓝牙分包长写报错、首次配对码提示、奇瑞车系试连过滤与后台无感保活，请立即更新至 v2.9.15 (Build 209150006)"
     },
     "beta": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150007,
-        "sha256": "9d5e2d3db99219e693f94094b03b137434adbc34e3f82c7c77e23aa6ff13078c",
-        "fileSize": 5430061,
+        "versionCode": 209150008,
+        "sha256": "527fac646d0d0acf694592fd9ab92403b4de7701fab969d5a3109afe5619523c",
+        "fileSize": 5430063,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=9d5e2d3d",
+          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=527fac64",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk"
         ],
-        "changelog": "Qiri+ v2.9.15 (Build 209150007) · 测试版（同步稳定版） · 首页快捷车控栏拖拽定制、桌面小组件同步与锁车/解锁合并、按 VIN 编辑车辆颜色 · commit f01b570e39c0",
-        "publishedAt": "2026-12-19T05:47:30Z"
+        "changelog": "Qiri+ v2.9.15 (Build 209150008) · 测试版（同步稳定版） · 修复蓝牙冷唤醒首帧误报续航低、优化珍珠白车漆(#99A29F)、新增车速/档位诊断日志与16MB本地日志扩容 · commit e765cb9fe1f9",
+        "publishedAt": "2026-12-19T08:19:04Z"
       },
       "minSupportedVersionName": "2.9.15",
       "minSupportedVersionCode": 209150006,
-      "forceUpdateNotice": "修复 iOS 蓝牙分包长写报错、首次配对码提示、奇瑞车系试连过滤与后台无感保活，请立即更新至 v2.9.15 (Build 209150006)",
-      "versionName": "2.9.15",
-      "versionCode": 209150008,
-      "publishedAt": "2026-12-19T08:17:20Z",
-      "releaseNotes": "• 修复蓝牙刚连接唤醒时首帧误报「续航低」的问题\n• 调整「珍珠白」车漆色彩为更柔和的 #99A29F\n• 新增车速/档位与行驶态诊断日志，本地日志扩容至 16 MB",
-      "sha256": "527fac646d0d0acf694592fd9ab92403b4de7701fab969d5a3109afe5619523c",
-      "fileSize": 5430063,
-      "fileName": "QiriPlus-beta.apk",
-      "downloadUrl": "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=527fac64",
-      "fallbackUrls": [
-        "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk"
-      ]
+      "forceUpdateNotice": "修复 iOS 蓝牙分包长写报错、首次配对码提示、奇瑞车系试连过滤与后台无感保活，请立即更新至 v2.9.15 (Build 209150006)"
     }
   },
   "ios": {
     "stable": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150007,
-        "sha256": "60417bf3c0e1f0adee31b94fea24f4eb989d844f8ca544788c7791c734b63c5f",
-        "fileSize": 28540994,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150007-unsigned.ipa",
+        "versionCode": 209150008,
+        "sha256": "1fd1a8319c33644d5782a84c19a9b681a1cadc899d68b2de781a2285a1daee5e",
+        "fileSize": 28543092,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150008-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.15-209150007-unsigned.ipa?v=60417bf3",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150007-unsigned.ipa"
+          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.15-209150008-unsigned.ipa?v=1fd1a831",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150008-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.15 (Build 209150007) · 稳定版（未签名自签包） · 首页快捷车控栏拖拽定制、桌面小组件同步与锁车/解锁合并、按 VIN 编辑车辆颜色 · commit f01b570e39c0",
-        "publishedAt": "2026-12-19T05:47:30Z"
+        "changelog": "Qiri+ iOS v2.9.15 (Build 209150008) · 稳定版（未签名自签包） · 修复蓝牙冷唤醒首帧误报续航低、优化珍珠白车漆(#99A29F)、新增车速/档位诊断日志与16MB本地日志扩容 · commit e765cb9fe1f9",
+        "publishedAt": "2026-12-19T08:19:04Z"
       },
       "minSupportedVersionName": "2.9.15",
       "minSupportedVersionCode": 209150006,
-      "forceUpdateNotice": "修复 iOS 蓝牙分包长写报错、首次配对码提示、奇瑞车系试连过滤与后台无感保活，请立即更新至 v2.9.15 (Build 209150006)",
-      "versionName": "2.9.15",
-      "versionCode": 209150008,
-      "publishedAt": "2026-12-19T08:17:20Z",
-      "releaseNotes": "• 修复蓝牙刚连接唤醒时首帧误报「续航低」的问题\n• 调整「珍珠白」车漆色彩为更柔和的 #99A29F\n• 新增车速/档位与行驶态诊断日志，本地日志扩容至 16 MB",
-      "sha256": "1fd1a8319c33644d5782a84c19a9b681a1cadc899d68b2de781a2285a1daee5e",
-      "fileSize": 28543092,
-      "fileName": "QiriPlus-2.9.15-209150008-unsigned.ipa",
-      "downloadUrl": "https://dl.flik6.net/ios/stable/QiriPlus-2.9.15-209150008-unsigned.ipa?v=1fd1a831",
-      "fallbackUrls": [
-        "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150008-unsigned.ipa"
-      ]
+      "forceUpdateNotice": "修复 iOS 蓝牙分包长写报错、首次配对码提示、奇瑞车系试连过滤与后台无感保活，请立即更新至 v2.9.15 (Build 209150006)"
     },
     "beta": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150007,
-        "sha256": "60417bf3c0e1f0adee31b94fea24f4eb989d844f8ca544788c7791c734b63c5f",
-        "fileSize": 28540994,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150007-unsigned.ipa",
+        "versionCode": 209150008,
+        "sha256": "1fd1a8319c33644d5782a84c19a9b681a1cadc899d68b2de781a2285a1daee5e",
+        "fileSize": 28543092,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150008-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.15-209150007-unsigned.ipa?v=60417bf3",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150007-unsigned.ipa"
+          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.15-209150008-unsigned.ipa?v=1fd1a831",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150008-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.15 (Build 209150007) · 测试版（同步稳定版 · 未签名自签包） · 首页快捷车控栏拖拽定制、桌面小组件同步与锁车/解锁合并、按 VIN 编辑车辆颜色 · commit f01b570e39c0",
-        "publishedAt": "2026-12-19T05:47:30Z"
+        "changelog": "Qiri+ iOS v2.9.15 (Build 209150008) · 测试版（同步稳定版 · 未签名自签包） · 修复蓝牙冷唤醒首帧误报续航低、优化珍珠白车漆(#99A29F)、新增车速/档位诊断日志与16MB本地日志扩容 · commit e765cb9fe1f9",
+        "publishedAt": "2026-12-19T08:19:04Z"
       },
       "minSupportedVersionName": "2.9.15",
       "minSupportedVersionCode": 209150006,
-      "forceUpdateNotice": "修复 iOS 蓝牙分包长写报错、首次配对码提示、奇瑞车系试连过滤与后台无感保活，请立即更新至 v2.9.15 (Build 209150006)",
-      "versionName": "2.9.15",
-      "versionCode": 209150008,
-      "publishedAt": "2026-12-19T08:17:20Z",
-      "releaseNotes": "• 修复蓝牙刚连接唤醒时首帧误报「续航低」的问题\n• 调整「珍珠白」车漆色彩为更柔和的 #99A29F\n• 新增车速/档位与行驶态诊断日志，本地日志扩容至 16 MB",
-      "sha256": "1fd1a8319c33644d5782a84c19a9b681a1cadc899d68b2de781a2285a1daee5e",
-      "fileSize": 28543092,
-      "fileName": "QiriPlus-2.9.15-209150008-unsigned.ipa",
-      "downloadUrl": "https://dl.flik6.net/ios/beta/QiriPlus-2.9.15-209150008-unsigned.ipa?v=1fd1a831",
-      "fallbackUrls": [
-        "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150008-unsigned.ipa"
-      ]
+      "forceUpdateNotice": "修复 iOS 蓝牙分包长写报错、首次配对码提示、奇瑞车系试连过滤与后台无感保活，请立即更新至 v2.9.15 (Build 209150006)"
     }
   }
 }
