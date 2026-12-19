@@ -1,80 +1,80 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T14:10:27Z",
+  "updatedAt": "2026-12-19T14:58:23Z",
   "android": {
     "stable": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150009,
-        "sha256": "f9003d569fe60943606233f86473b6de4169175d1c067edd15a338003d4009c8",
-        "fileSize": 5430062,
+        "versionCode": 209150010,
+        "sha256": "ca6228e6f3537387667f7f689e294f861d2dfe831b2fb1aeb25d185640e876c9",
+        "fileSize": 5430065,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=f9003d56",
+          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=ca6228e6",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk"
         ],
-        "changelog": "Qiri+ v2.9.15 (Build 209150009) · 稳定版 · 优化 3D 车模透明透底与柔和羽化融合、移除车控抽屉割裂横线 · commit 7e173ea4d65e",
-        "publishedAt": "2026-12-19T14:10:27Z"
+        "changelog": "Qiri+ v2.9.15 (Build 209150010) · 稳定版 · 修复 iOS 3D 车模黑框显示，优化首页底部上滑整页联动滚动 · commit c042ec7f2789",
+        "publishedAt": "2026-12-19T14:58:23Z"
       },
       "minSupportedVersionName": "2.9.15",
-      "minSupportedVersionCode": 209150009,
-      "forceUpdateNotice": "优化 3D 车模与界面无缝视觉融合、车控抽屉视觉及近期蓝牙与车漆体验，请立即更新至 v2.9.15 (Build 209150009)"
+      "minSupportedVersionCode": 209150010,
+      "forceUpdateNotice": "修复 iOS 3D 车模背景黑框异常并优化首页整页滑动体验，请立即更新至 v2.9.15 (Build 209150010)"
     },
     "beta": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150009,
-        "sha256": "f9003d569fe60943606233f86473b6de4169175d1c067edd15a338003d4009c8",
-        "fileSize": 5430062,
+        "versionCode": 209150010,
+        "sha256": "ca6228e6f3537387667f7f689e294f861d2dfe831b2fb1aeb25d185640e876c9",
+        "fileSize": 5430065,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=f9003d56",
+          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=ca6228e6",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk"
         ],
-        "changelog": "Qiri+ v2.9.15 (Build 209150009) · 测试版（同步稳定版） · 优化 3D 车模透明透底与柔和羽化融合、移除车控抽屉割裂横线 · commit 7e173ea4d65e",
-        "publishedAt": "2026-12-19T14:10:27Z"
+        "changelog": "Qiri+ v2.9.15 (Build 209150010) · 测试版（同步稳定版） · 修复 iOS 3D 车模黑框显示，优化首页底部上滑整页联动滚动 · commit c042ec7f2789",
+        "publishedAt": "2026-12-19T14:58:23Z"
       },
       "minSupportedVersionName": "2.9.15",
-      "minSupportedVersionCode": 209150009,
-      "forceUpdateNotice": "优化 3D 车模与界面无缝视觉融合、车控抽屉视觉及近期蓝牙与车漆体验，请立即更新至 v2.9.15 (Build 209150009)"
+      "minSupportedVersionCode": 209150010,
+      "forceUpdateNotice": "修复 iOS 3D 车模背景黑框异常并优化首页整页滑动体验，请立即更新至 v2.9.15 (Build 209150010)"
     }
   },
   "ios": {
     "stable": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150009,
-        "sha256": "1872de65620fff1bf76fe8628249c2a122faf56732b82cf88101682647959a6b",
-        "fileSize": 28548625,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150009-unsigned.ipa",
+        "versionCode": 209150010,
+        "sha256": "1c1280f19b220e176b4570a1f0338168d37b2249a219a3fa113dafac2b2471be",
+        "fileSize": 28560865,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150010-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.15-209150009-unsigned.ipa?v=1872de65",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150009-unsigned.ipa"
+          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.15-209150010-unsigned.ipa?v=1c1280f1",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150010-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.15 (Build 209150009) · 稳定版（未签名自签包） · 优化 3D 车模透明透底与柔和羽化融合、移除车控抽屉割裂横线 · commit 7e173ea4d65e",
-        "publishedAt": "2026-12-19T14:10:27Z"
+        "changelog": "Qiri+ iOS v2.9.15 (Build 209150010) · 稳定版（未签名自签包） · 修复 iOS 3D 车模黑框显示，优化首页底部上滑整页联动滚动 · commit c042ec7f2789",
+        "publishedAt": "2026-12-19T14:58:23Z"
       },
       "minSupportedVersionName": "2.9.15",
-      "minSupportedVersionCode": 209150009,
-      "forceUpdateNotice": "优化 3D 车模与界面无缝视觉融合、车控抽屉视觉及近期蓝牙与车漆体验，请立即更新至 v2.9.15 (Build 209150009)"
+      "minSupportedVersionCode": 209150010,
+      "forceUpdateNotice": "修复 iOS 3D 车模背景黑框异常并优化首页整页滑动体验，请立即更新至 v2.9.15 (Build 209150010)"
     },
     "beta": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150009,
-        "sha256": "1872de65620fff1bf76fe8628249c2a122faf56732b82cf88101682647959a6b",
-        "fileSize": 28548625,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150009-unsigned.ipa",
+        "versionCode": 209150010,
+        "sha256": "1c1280f19b220e176b4570a1f0338168d37b2249a219a3fa113dafac2b2471be",
+        "fileSize": 28560865,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150010-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.15-209150009-unsigned.ipa?v=1872de65",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150009-unsigned.ipa"
+          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.15-209150010-unsigned.ipa?v=1c1280f1",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150010-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.15 (Build 209150009) · 测试版（同步稳定版 · 未签名自签包） · 优化 3D 车模透明透底与柔和羽化融合、移除车控抽屉割裂横线 · commit 7e173ea4d65e",
-        "publishedAt": "2026-12-19T14:10:27Z"
+        "changelog": "Qiri+ iOS v2.9.15 (Build 209150010) · 测试版（同步稳定版 · 未签名自签包） · 修复 iOS 3D 车模黑框显示，优化首页底部上滑整页联动滚动 · commit c042ec7f2789",
+        "publishedAt": "2026-12-19T14:58:23Z"
       },
       "minSupportedVersionName": "2.9.15",
-      "minSupportedVersionCode": 209150009,
-      "forceUpdateNotice": "优化 3D 车模与界面无缝视觉融合、车控抽屉视觉及近期蓝牙与车漆体验，请立即更新至 v2.9.15 (Build 209150009)"
+      "minSupportedVersionCode": 209150010,
+      "forceUpdateNotice": "修复 iOS 3D 车模背景黑框异常并优化首页整页滑动体验，请立即更新至 v2.9.15 (Build 209150010)"
     }
   }
 }
