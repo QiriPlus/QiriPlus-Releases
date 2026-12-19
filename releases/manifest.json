@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T15:37:16Z",
+  "updatedAt": "2026-12-19T16:31:15Z",
   "android": {
     "stable": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150011,
-        "sha256": "d87842b59b0ad3ed1c3f94f0f976918b0d44cf1123241dbe3ed4f25575ed9739",
-        "fileSize": 5462834,
+        "versionCode": 209150012,
+        "sha256": "831987f822e965969b7d52e86b925f24c38f21ee2be7f0f0cb84525ad6338228",
+        "fileSize": 5464681,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=d87842b5",
+          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=831987f8",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk"
         ],
-        "changelog": "Qiri+ v2.9.15 (Build 209150011) · 稳定版 · 支持 3D 场景云端签名热更新、自动熔断回滚与动态出场动画列表 · commit 8e6d504f4418",
-        "publishedAt": "2026-12-19T15:37:16Z"
+        "changelog": "Qiri+ v2.9.15 (Build 209150012) · 稳定版 · 修复 3D 云端热更重载与熔断误判、在「关于 Qiri+」新增 3D 场景状态展示与一键手动同步，内置 3.0x 高清锐化与 3 款新入场动画 · commit de81e730eebe",
+        "publishedAt": "2026-12-19T16:31:15Z"
       },
       "minSupportedVersionName": "2.9.15",
       "minSupportedVersionCode": 209150010,
@@ -23,16 +23,16 @@
     "beta": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150011,
-        "sha256": "d87842b59b0ad3ed1c3f94f0f976918b0d44cf1123241dbe3ed4f25575ed9739",
-        "fileSize": 5462834,
+        "versionCode": 209150012,
+        "sha256": "831987f822e965969b7d52e86b925f24c38f21ee2be7f0f0cb84525ad6338228",
+        "fileSize": 5464681,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=d87842b5",
+          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=831987f8",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk"
         ],
-        "changelog": "Qiri+ v2.9.15 (Build 209150011) · 测试版（同步稳定版） · 支持 3D 场景云端签名热更新、自动熔断回滚与动态出场动画列表 · commit 8e6d504f4418",
-        "publishedAt": "2026-12-19T15:37:16Z"
+        "changelog": "Qiri+ v2.9.15 (Build 209150012) · 测试版（同步稳定版） · 修复 3D 云端热更重载与熔断误判、在「关于 Qiri+」新增 3D 场景状态展示与一键手动同步，内置 3.0x 高清锐化与 3 款新入场动画 · commit de81e730eebe",
+        "publishedAt": "2026-12-19T16:31:15Z"
       },
       "minSupportedVersionName": "2.9.15",
       "minSupportedVersionCode": 209150010,
@@ -43,16 +43,16 @@
     "stable": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150011,
-        "sha256": "0e629dafcc38662ac6b8d43b2a7b31b6b6d72ac85b7c7f648e3b0e855cdfef7f",
-        "fileSize": 28634668,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150011-unsigned.ipa",
+        "versionCode": 209150012,
+        "sha256": "2535940df04b710771d077c3fd5a8e0f9ace765d9adf64e749b10f0329305bf2",
+        "fileSize": 28653257,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150012-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.15-209150011-unsigned.ipa?v=0e629daf",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150011-unsigned.ipa"
+          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.15-209150012-unsigned.ipa?v=2535940d",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150012-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.15 (Build 209150011) · 稳定版（未签名自签包） · 支持 3D 场景云端签名热更新、自动熔断回滚与动态出场动画列表 · commit 8e6d504f4418",
-        "publishedAt": "2026-12-19T15:37:16Z"
+        "changelog": "Qiri+ iOS v2.9.15 (Build 209150012) · 稳定版（未签名自签包） · 修复 3D 云端热更重载与熔断误判、在「关于 Qiri+」新增 3D 场景状态展示与一键手动同步，内置 3.0x 高清锐化与 3 款新入场动画 · commit de81e730eebe",
+        "publishedAt": "2026-12-19T16:31:15Z"
       },
       "minSupportedVersionName": "2.9.15",
       "minSupportedVersionCode": 209150010,
@@ -61,16 +61,16 @@
     "beta": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150011,
-        "sha256": "0e629dafcc38662ac6b8d43b2a7b31b6b6d72ac85b7c7f648e3b0e855cdfef7f",
-        "fileSize": 28634668,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150011-unsigned.ipa",
+        "versionCode": 209150012,
+        "sha256": "2535940df04b710771d077c3fd5a8e0f9ace765d9adf64e749b10f0329305bf2",
+        "fileSize": 28653257,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150012-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.15-209150011-unsigned.ipa?v=0e629daf",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150011-unsigned.ipa"
+          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.15-209150012-unsigned.ipa?v=2535940d",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150012-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.15 (Build 209150011) · 测试版（同步稳定版 · 未签名自签包） · 支持 3D 场景云端签名热更新、自动熔断回滚与动态出场动画列表 · commit 8e6d504f4418",
-        "publishedAt": "2026-12-19T15:37:16Z"
+        "changelog": "Qiri+ iOS v2.9.15 (Build 209150012) · 测试版（同步稳定版 · 未签名自签包） · 修复 3D 云端热更重载与熔断误判、在「关于 Qiri+」新增 3D 场景状态展示与一键手动同步，内置 3.0x 高清锐化与 3 款新入场动画 · commit de81e730eebe",
+        "publishedAt": "2026-12-19T16:31:15Z"
       },
       "minSupportedVersionName": "2.9.15",
       "minSupportedVersionCode": 209150010,
