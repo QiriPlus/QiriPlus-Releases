@@ -1,41 +1,41 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T17:59:18Z",
+  "updatedAt": "2026-12-20T04:58:07Z",
   "android": {
     "stable": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150015,
-        "sha256": "ae3e722a882c63ac8309674b9c51b7b07c9474dc2ba7e78b151930ca5cb75c1e",
-        "fileSize": 5465775,
+        "versionCode": 209150016,
+        "sha256": "315eb9d867db50c83f17d8992ad084a17759e11ef5bda5908738aa7e345edb20",
+        "fileSize": 5465769,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=ae3e722a",
+          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=315eb9d8",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk"
         ],
-        "changelog": "Qiri+ v2.9.15 (Build 209150015) · 稳定版 · 修复云端远程控制与蓝牙冷唤醒瞬间误报「续航低 / 剩余油量 --% / 油耗 0.0 L」（统一两层字段保护与 6s 时序确认），同步内置「侧方停车」「车头入库」「倒车出库」3 款真实泊车 3D 入场动画 · commit b01333d0129f",
-        "publishedAt": "2026-12-19T17:59:18Z"
+        "changelog": "Qiri+ v2.9.15 (Build 209150016) · 稳定版 · 3D 场景全面升级为纯云端动态拉取与本地永久缓存（支持上一正常版本自动熔断回滚），并将 3D 场景同步整合进「软件更新」与精简「关于 Qiri+」页面 · commit 63d31c7eb1f7",
+        "publishedAt": "2026-12-20T04:58:07Z"
       },
       "minSupportedVersionName": "2.9.15",
-      "minSupportedVersionCode": 209150010,
+      "minSupportedVersionCode": 209150016,
       "forceUpdateNotice": "修复 iOS 3D 车模背景黑框异常并优化首页整页滑动体验，请立即更新至 v2.9.15 (Build 209150010)"
     },
     "beta": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150015,
-        "sha256": "ae3e722a882c63ac8309674b9c51b7b07c9474dc2ba7e78b151930ca5cb75c1e",
-        "fileSize": 5465775,
+        "versionCode": 209150016,
+        "sha256": "315eb9d867db50c83f17d8992ad084a17759e11ef5bda5908738aa7e345edb20",
+        "fileSize": 5465769,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=ae3e722a",
+          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=315eb9d8",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk"
         ],
-        "changelog": "Qiri+ v2.9.15 (Build 209150015) · 测试版（同步稳定版） · 修复云端远程控制与蓝牙冷唤醒瞬间误报「续航低 / 剩余油量 --% / 油耗 0.0 L」（统一两层字段保护与 6s 时序确认），同步内置「侧方停车」「车头入库」「倒车出库」3 款真实泊车 3D 入场动画 · commit b01333d0129f",
-        "publishedAt": "2026-12-19T17:59:18Z"
+        "changelog": "Qiri+ v2.9.15 (Build 209150016) · 测试版（同步稳定版） · 3D 场景全面升级为纯云端动态拉取与本地永久缓存（支持上一正常版本自动熔断回滚），并将 3D 场景同步整合进「软件更新」与精简「关于 Qiri+」页面 · commit 63d31c7eb1f7",
+        "publishedAt": "2026-12-20T04:58:07Z"
       },
       "minSupportedVersionName": "2.9.15",
-      "minSupportedVersionCode": 209150010,
+      "minSupportedVersionCode": 209150016,
       "forceUpdateNotice": "修复 iOS 3D 车模背景黑框异常并优化首页整页滑动体验，请立即更新至 v2.9.15 (Build 209150010)"
     }
   },
@@ -43,37 +43,37 @@
     "stable": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150015,
-        "sha256": "f702b87c07fef70aaf21db0433d89b19f8c12c51860b323114bfe7fd067f7f26",
-        "fileSize": 28670676,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150015-unsigned.ipa",
+        "versionCode": 209150016,
+        "sha256": "f9e64f780e3e13b675339c66a5c7a893c62755c670bc0ae38ac7f4eb09ba8a68",
+        "fileSize": 28681022,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150016-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.15-209150015-unsigned.ipa?v=f702b87c",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150015-unsigned.ipa"
+          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.15-209150016-unsigned.ipa?v=f9e64f78",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150016-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.15 (Build 209150015) · 稳定版（未签名自签包） · 修复云端远程控制与蓝牙冷唤醒瞬间误报「续航低 / 剩余油量 --% / 油耗 0.0 L」（统一两层字段保护与 6s 时序确认），同步内置「侧方停车」「车头入库」「倒车出库」3 款真实泊车 3D 入场动画 · commit b01333d0129f",
-        "publishedAt": "2026-12-19T17:59:18Z"
+        "changelog": "Qiri+ iOS v2.9.15 (Build 209150016) · 稳定版（未签名自签包） · 3D 场景全面升级为纯云端动态拉取与本地永久缓存（支持上一正常版本自动熔断回滚），并将 3D 场景同步整合进「软件更新」与精简「关于 Qiri+」页面 · commit 63d31c7eb1f7",
+        "publishedAt": "2026-12-20T04:58:07Z"
       },
       "minSupportedVersionName": "2.9.15",
-      "minSupportedVersionCode": 209150010,
+      "minSupportedVersionCode": 209150016,
       "forceUpdateNotice": "修复 iOS 3D 车模背景黑框异常并优化首页整页滑动体验，请立即更新至 v2.9.15 (Build 209150010)"
     },
     "beta": {
       "latest": {
         "versionName": "2.9.15",
-        "versionCode": 209150015,
-        "sha256": "f702b87c07fef70aaf21db0433d89b19f8c12c51860b323114bfe7fd067f7f26",
-        "fileSize": 28670676,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150015-unsigned.ipa",
+        "versionCode": 209150016,
+        "sha256": "f9e64f780e3e13b675339c66a5c7a893c62755c670bc0ae38ac7f4eb09ba8a68",
+        "fileSize": 28681022,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150016-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.15-209150015-unsigned.ipa?v=f702b87c",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150015-unsigned.ipa"
+          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.15-209150016-unsigned.ipa?v=f9e64f78",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150016-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.15 (Build 209150015) · 测试版（同步稳定版 · 未签名自签包） · 修复云端远程控制与蓝牙冷唤醒瞬间误报「续航低 / 剩余油量 --% / 油耗 0.0 L」（统一两层字段保护与 6s 时序确认），同步内置「侧方停车」「车头入库」「倒车出库」3 款真实泊车 3D 入场动画 · commit b01333d0129f",
-        "publishedAt": "2026-12-19T17:59:18Z"
+        "changelog": "Qiri+ iOS v2.9.15 (Build 209150016) · 测试版（同步稳定版 · 未签名自签包） · 3D 场景全面升级为纯云端动态拉取与本地永久缓存（支持上一正常版本自动熔断回滚），并将 3D 场景同步整合进「软件更新」与精简「关于 Qiri+」页面 · commit 63d31c7eb1f7",
+        "publishedAt": "2026-12-20T04:58:07Z"
       },
       "minSupportedVersionName": "2.9.15",
-      "minSupportedVersionCode": 209150010,
+      "minSupportedVersionCode": 209150016,
       "forceUpdateNotice": "修复 iOS 3D 车模背景黑框异常并优化首页整页滑动体验，请立即更新至 v2.9.15 (Build 209150010)"
     }
   }
