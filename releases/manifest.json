@@ -1,79 +1,79 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T04:58:07Z",
+  "updatedAt": "2026-12-21T13:56:33Z",
   "android": {
     "stable": {
       "latest": {
-        "versionName": "2.9.15",
-        "versionCode": 209150016,
-        "sha256": "315eb9d867db50c83f17d8992ad084a17759e11ef5bda5908738aa7e345edb20",
-        "fileSize": 5465769,
+        "versionName": "2.9.16",
+        "versionCode": 209160001,
+        "sha256": "5eb0e8635395f05ce022195d48bded221630756f200d68c9e8d7d0dbf00a97c8",
+        "fileSize": 5465758,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=315eb9d8",
+          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=5eb0e863",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk"
         ],
-        "changelog": "Qiri+ v2.9.15 (Build 209150016) · 稳定版 · 3D 场景全面升级为纯云端动态拉取与本地永久缓存（支持上一正常版本自动熔断回滚），并将 3D 场景同步整合进「软件更新」与精简「关于 Qiri+」页面 · commit 63d31c7eb1f7",
-        "publishedAt": "2026-12-20T04:58:07Z"
+        "changelog": "Qiri+ v2.9.16 (Build 209160001) · 稳定版 · 修复 3D 车牌变黑（UV精准拆分材质）、小组件截图强制全车闭合、冷启动并行预取与后台静默无感热重载 · commit 1ebb293317b7",
+        "publishedAt": "2026-12-21T13:56:33Z"
       },
-      "minSupportedVersionName": "2.9.15",
-      "minSupportedVersionCode": 209150016,
+      "minSupportedVersionName": "2.9.16",
+      "minSupportedVersionCode": 209160001,
       "forceUpdateNotice": "修复 iOS 3D 车模背景黑框异常并优化首页整页滑动体验，请立即更新至 v2.9.15 (Build 209150010)"
     },
     "beta": {
       "latest": {
-        "versionName": "2.9.15",
-        "versionCode": 209150016,
-        "sha256": "315eb9d867db50c83f17d8992ad084a17759e11ef5bda5908738aa7e345edb20",
-        "fileSize": 5465769,
+        "versionName": "2.9.16",
+        "versionCode": 209160001,
+        "sha256": "5eb0e8635395f05ce022195d48bded221630756f200d68c9e8d7d0dbf00a97c8",
+        "fileSize": 5465758,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=315eb9d8",
+          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=5eb0e863",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk"
         ],
-        "changelog": "Qiri+ v2.9.15 (Build 209150016) · 测试版（同步稳定版） · 3D 场景全面升级为纯云端动态拉取与本地永久缓存（支持上一正常版本自动熔断回滚），并将 3D 场景同步整合进「软件更新」与精简「关于 Qiri+」页面 · commit 63d31c7eb1f7",
-        "publishedAt": "2026-12-20T04:58:07Z"
+        "changelog": "Qiri+ v2.9.16 (Build 209160001) · 测试版（同步稳定版） · 修复 3D 车牌变黑（UV精准拆分材质）、小组件截图强制全车闭合、冷启动并行预取与后台静默无感热重载 · commit 1ebb293317b7",
+        "publishedAt": "2026-12-21T13:56:33Z"
       },
-      "minSupportedVersionName": "2.9.15",
-      "minSupportedVersionCode": 209150016,
+      "minSupportedVersionName": "2.9.16",
+      "minSupportedVersionCode": 209160001,
       "forceUpdateNotice": "修复 iOS 3D 车模背景黑框异常并优化首页整页滑动体验，请立即更新至 v2.9.15 (Build 209150010)"
     }
   },
   "ios": {
     "stable": {
       "latest": {
-        "versionName": "2.9.15",
-        "versionCode": 209150016,
-        "sha256": "f9e64f780e3e13b675339c66a5c7a893c62755c670bc0ae38ac7f4eb09ba8a68",
-        "fileSize": 28681022,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150016-unsigned.ipa",
+        "versionName": "2.9.16",
+        "versionCode": 209160001,
+        "sha256": "1bb7ac981ca3af808441bfbef0e8cb23689ad6705045955b43d1c6a72f6d6329",
+        "fileSize": 28691451,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.16-209160001-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.15-209150016-unsigned.ipa?v=f9e64f78",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.15-209150016-unsigned.ipa"
+          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.16-209160001-unsigned.ipa?v=1bb7ac98",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.16-209160001-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.15 (Build 209150016) · 稳定版（未签名自签包） · 3D 场景全面升级为纯云端动态拉取与本地永久缓存（支持上一正常版本自动熔断回滚），并将 3D 场景同步整合进「软件更新」与精简「关于 Qiri+」页面 · commit 63d31c7eb1f7",
-        "publishedAt": "2026-12-20T04:58:07Z"
+        "changelog": "Qiri+ iOS v2.9.16 (Build 209160001) · 稳定版（未签名自签包） · 修复 3D 车牌变黑（UV精准拆分材质）、小组件截图强制全车闭合、冷启动并行预取与后台静默无感热重载 · commit 1ebb293317b7",
+        "publishedAt": "2026-12-21T13:56:33Z"
       },
-      "minSupportedVersionName": "2.9.15",
-      "minSupportedVersionCode": 209150016,
+      "minSupportedVersionName": "2.9.16",
+      "minSupportedVersionCode": 209160001,
       "forceUpdateNotice": "修复 iOS 3D 车模背景黑框异常并优化首页整页滑动体验，请立即更新至 v2.9.15 (Build 209150010)"
     },
     "beta": {
       "latest": {
-        "versionName": "2.9.15",
-        "versionCode": 209150016,
-        "sha256": "f9e64f780e3e13b675339c66a5c7a893c62755c670bc0ae38ac7f4eb09ba8a68",
-        "fileSize": 28681022,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150016-unsigned.ipa",
+        "versionName": "2.9.16",
+        "versionCode": 209160001,
+        "sha256": "1bb7ac981ca3af808441bfbef0e8cb23689ad6705045955b43d1c6a72f6d6329",
+        "fileSize": 28691451,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.16-209160001-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.15-209150016-unsigned.ipa?v=f9e64f78",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.15-209150016-unsigned.ipa"
+          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.16-209160001-unsigned.ipa?v=1bb7ac98",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.16-209160001-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.15 (Build 209150016) · 测试版（同步稳定版 · 未签名自签包） · 3D 场景全面升级为纯云端动态拉取与本地永久缓存（支持上一正常版本自动熔断回滚），并将 3D 场景同步整合进「软件更新」与精简「关于 Qiri+」页面 · commit 63d31c7eb1f7",
-        "publishedAt": "2026-12-20T04:58:07Z"
+        "changelog": "Qiri+ iOS v2.9.16 (Build 209160001) · 测试版（同步稳定版 · 未签名自签包） · 修复 3D 车牌变黑（UV精准拆分材质）、小组件截图强制全车闭合、冷启动并行预取与后台静默无感热重载 · commit 1ebb293317b7",
+        "publishedAt": "2026-12-21T13:56:33Z"
       },
-      "minSupportedVersionName": "2.9.15",
-      "minSupportedVersionCode": 209150016,
+      "minSupportedVersionName": "2.9.16",
+      "minSupportedVersionCode": 209160001,
       "forceUpdateNotice": "修复 iOS 3D 车模背景黑框异常并优化首页整页滑动体验，请立即更新至 v2.9.15 (Build 209150010)"
     }
   }
