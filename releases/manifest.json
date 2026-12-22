@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T09:40:40Z",
+  "updatedAt": "2026-12-22T09:51:35Z",
   "android": {
     "stable": {
       "latest": {
         "versionName": "2.9.16",
-        "versionCode": 209160010,
-        "sha256": "c12cb957ec4608269661c76d1539f8d773ad141c61a45012f4521d203a0a832e",
-        "fileSize": 5465819,
+        "versionCode": 209160012,
+        "sha256": "6a2623230304387bd7557c9f4e1303f634c99643b1564a656dd0db09ed2c7ba7",
+        "fileSize": 5482532,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=c12cb957",
+          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=6a262323",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk"
         ],
-        "changelog": "Qiri+ v2.9.16 (Build 209160010) · 稳定版 · IOS端左侧侧滑返回优化。**优化小bug** · commit 212dce856413",
-        "publishedAt": "2026-12-22T07:07:28Z"
+        "changelog": "Qiri+ v2.9.16 (Build 209160012) · 稳定版 · 安全加固（7天签名准入租约与强更防回滚）、设置多级标准侧滑返回、地图瓦片本地持久化缓存、3D与UI性能优化 · commit 42704380df76",
+        "publishedAt": "2026-12-22T09:51:35Z"
       },
       "minSupportedVersionName": "2.9.16",
       "minSupportedVersionCode": 209160010,
@@ -43,16 +43,16 @@
     "stable": {
       "latest": {
         "versionName": "2.9.16",
-        "versionCode": 209160010,
-        "sha256": "c1a4953788ba1f9d35128659ec02dedefadb20fa4d8e36a7bffa7e008a10273f",
-        "fileSize": 28721154,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.16-209160010-unsigned.ipa",
+        "versionCode": 209160012,
+        "sha256": "4c0d347d5cc5c4738cd0c73736369b418c6ef812027fdf0f4296704297a61b56",
+        "fileSize": 28765493,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.16-209160012-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.16-209160010-unsigned.ipa?v=c1a49537",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.16-209160010-unsigned.ipa"
+          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.16-209160012-unsigned.ipa?v=4c0d347d",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.16-209160012-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.16 (Build 209160010) · 稳定版（未签名自签包） · IOS端左侧侧滑返回优化。**优化小bug** · commit 212dce856413",
-        "publishedAt": "2026-12-22T07:07:28Z"
+        "changelog": "Qiri+ iOS v2.9.16 (Build 209160012) · 稳定版（未签名自签包） · 安全加固（7天签名准入租约与强更防回滚）、设置多级标准侧滑返回、地图瓦片本地持久化缓存、3D与UI性能优化 · commit 42704380df76",
+        "publishedAt": "2026-12-22T09:51:35Z"
       },
       "minSupportedVersionName": "2.9.16",
       "minSupportedVersionCode": 209160010,
