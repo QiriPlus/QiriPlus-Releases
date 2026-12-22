@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T07:07:28Z",
+  "updatedAt": "2026-12-22T07:27:46Z",
   "android": {
     "stable": {
       "latest": {
@@ -23,16 +23,16 @@
     "beta": {
       "latest": {
         "versionName": "2.9.16",
-        "versionCode": 209160010,
-        "sha256": "c12cb957ec4608269661c76d1539f8d773ad141c61a45012f4521d203a0a832e",
-        "fileSize": 5465819,
+        "versionCode": 209160011,
+        "sha256": "15f3c857f372ba50cf964154df96f2b4c99095849e9910a8517f5c1f8e3758ae",
+        "fileSize": 5466145,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=c12cb957",
+          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=15f3c857",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk"
         ],
-        "changelog": "Qiri+ v2.9.16 (Build 209160010) · 测试版（同步稳定版） · IOS端左侧侧滑返回优化。**优化小bug** · commit 212dce856413",
-        "publishedAt": "2026-12-22T07:07:28Z"
+        "changelog": "Qiri+ v2.9.16 (Build 209160011) · 测试版 · Qiri+ v2.9.16 (Build 209160011) · commit 6177577d3c86",
+        "publishedAt": "2026-12-22T07:27:46Z"
       },
       "minSupportedVersionName": "2.9.16",
       "minSupportedVersionCode": 209160010,
