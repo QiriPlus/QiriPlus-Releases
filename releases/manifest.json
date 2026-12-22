@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T07:27:46Z",
+  "updatedAt": "2026-12-22T09:40:40Z",
   "android": {
     "stable": {
       "latest": {
@@ -23,16 +23,16 @@
     "beta": {
       "latest": {
         "versionName": "2.9.16",
-        "versionCode": 209160011,
-        "sha256": "15f3c857f372ba50cf964154df96f2b4c99095849e9910a8517f5c1f8e3758ae",
-        "fileSize": 5466145,
+        "versionCode": 209160012,
+        "sha256": "e851964750621f2692b9d8188b339b721afa3ef26513729b0d9161e79f3aa713",
+        "fileSize": 5482547,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=15f3c857",
+          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=e8519647",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk"
         ],
-        "changelog": "Qiri+ v2.9.16 (Build 209160011) · 测试版 · Qiri+ v2.9.16 (Build 209160011) · commit 6177577d3c86",
-        "publishedAt": "2026-12-22T07:27:46Z"
+        "changelog": "Qiri+ v2.9.16 (Build 209160012) · 测试版 · 安全加固：7天签名准入租约、强更高水位防回滚与426/403策略联动，以及地图/3D/UI性能优化 · commit 42704380df76",
+        "publishedAt": "2026-12-22T09:40:40Z"
       },
       "minSupportedVersionName": "2.9.16",
       "minSupportedVersionCode": 209160010,
@@ -61,16 +61,16 @@
     "beta": {
       "latest": {
         "versionName": "2.9.16",
-        "versionCode": 209160010,
-        "sha256": "c1a4953788ba1f9d35128659ec02dedefadb20fa4d8e36a7bffa7e008a10273f",
-        "fileSize": 28721154,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.16-209160010-unsigned.ipa",
+        "versionCode": 209160012,
+        "sha256": "103e28bcf7ffe07a8de5277375808db9cb00632cb1d5e691471b2826a116333b",
+        "fileSize": 28765488,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.16-209160012-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.16-209160010-unsigned.ipa?v=c1a49537",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.16-209160010-unsigned.ipa"
+          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.16-209160012-unsigned.ipa?v=103e28bc",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.16-209160012-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.16 (Build 209160010) · 测试版（同步稳定版 · 未签名自签包） · IOS端左侧侧滑返回优化。**优化小bug** · commit 212dce856413",
-        "publishedAt": "2026-12-22T07:07:28Z"
+        "changelog": "Qiri+ iOS v2.9.16 (Build 209160012) · 测试版（未签名自签包） · 安全加固：7天签名准入租约、强更高水位防回滚与426/403策略联动，以及地图/3D/UI性能优化 · commit 42704380df76",
+        "publishedAt": "2026-12-22T09:40:40Z"
       },
       "minSupportedVersionName": "2.9.16",
       "minSupportedVersionCode": 209160010,
