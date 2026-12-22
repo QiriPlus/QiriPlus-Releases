@@ -1,41 +1,41 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T03:43:42Z",
+  "updatedAt": "2026-12-22T07:07:28Z",
   "android": {
     "stable": {
       "latest": {
         "versionName": "2.9.16",
-        "versionCode": 209160005,
-        "sha256": "64b8b2145450a19674920a0a4274c56f44aef5266e4dec5efc03a027210b7107",
-        "fileSize": 5465766,
+        "versionCode": 209160010,
+        "sha256": "c12cb957ec4608269661c76d1539f8d773ad141c61a45012f4521d203a0a832e",
+        "fileSize": 5465819,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=64b8b214",
+          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=c12cb957",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk"
         ],
-        "changelog": "Qiri+ v2.9.16 (Build 209160005) · 稳定版 · IOS端新增左侧侧滑返回。**修复行程地图侧滑卡在半屏。修复地图透出到左侧首页 3D 车模区域** · commit 12cbb00e56de",
-        "publishedAt": "2026-12-22T03:43:42Z"
+        "changelog": "Qiri+ v2.9.16 (Build 209160010) · 稳定版 · IOS端左侧侧滑返回优化。**优化小bug** · commit 212dce856413",
+        "publishedAt": "2026-12-22T07:07:28Z"
       },
       "minSupportedVersionName": "2.9.16",
-      "minSupportedVersionCode": 209160005,
+      "minSupportedVersionCode": 209160010,
       "forceUpdateNotice": "修复 iOS 3D 车模背景黑框异常并优化首页整页滑动体验，请立即更新至 v2.9.15 (Build 209150010)"
     },
     "beta": {
       "latest": {
         "versionName": "2.9.16",
-        "versionCode": 209160005,
-        "sha256": "64b8b2145450a19674920a0a4274c56f44aef5266e4dec5efc03a027210b7107",
-        "fileSize": 5465766,
+        "versionCode": 209160010,
+        "sha256": "c12cb957ec4608269661c76d1539f8d773ad141c61a45012f4521d203a0a832e",
+        "fileSize": 5465819,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=64b8b214",
+          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=c12cb957",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk"
         ],
-        "changelog": "Qiri+ v2.9.16 (Build 209160005) · 测试版（同步稳定版） · IOS端新增左侧侧滑返回。**修复行程地图侧滑卡在半屏。修复地图透出到左侧首页 3D 车模区域** · commit 12cbb00e56de",
-        "publishedAt": "2026-12-22T03:43:42Z"
+        "changelog": "Qiri+ v2.9.16 (Build 209160010) · 测试版（同步稳定版） · IOS端左侧侧滑返回优化。**优化小bug** · commit 212dce856413",
+        "publishedAt": "2026-12-22T07:07:28Z"
       },
       "minSupportedVersionName": "2.9.16",
-      "minSupportedVersionCode": 209160005,
+      "minSupportedVersionCode": 209160010,
       "forceUpdateNotice": "修复 iOS 3D 车模背景黑框异常并优化首页整页滑动体验，请立即更新至 v2.9.15 (Build 209150010)"
     }
   },
@@ -43,37 +43,37 @@
     "stable": {
       "latest": {
         "versionName": "2.9.16",
-        "versionCode": 209160005,
-        "sha256": "f67eb5b57d2da75a6758fc0b41c42adef1571cf4d7448eac17f1fdf8437cbe29",
-        "fileSize": 28690032,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.16-209160005-unsigned.ipa",
+        "versionCode": 209160010,
+        "sha256": "c1a4953788ba1f9d35128659ec02dedefadb20fa4d8e36a7bffa7e008a10273f",
+        "fileSize": 28721154,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.16-209160010-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.16-209160005-unsigned.ipa?v=f67eb5b5",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.16-209160005-unsigned.ipa"
+          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.16-209160010-unsigned.ipa?v=c1a49537",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.16-209160010-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.16 (Build 209160005) · 稳定版（未签名自签包） · IOS端新增左侧侧滑返回。**修复行程地图侧滑卡在半屏。修复地图透出到左侧首页 3D 车模区域** · commit 12cbb00e56de",
-        "publishedAt": "2026-12-22T03:43:42Z"
+        "changelog": "Qiri+ iOS v2.9.16 (Build 209160010) · 稳定版（未签名自签包） · IOS端左侧侧滑返回优化。**优化小bug** · commit 212dce856413",
+        "publishedAt": "2026-12-22T07:07:28Z"
       },
       "minSupportedVersionName": "2.9.16",
-      "minSupportedVersionCode": 209160005,
+      "minSupportedVersionCode": 209160010,
       "forceUpdateNotice": "修复 iOS 3D 车模背景黑框异常并优化首页整页滑动体验，请立即更新至 v2.9.15 (Build 209150010)"
     },
     "beta": {
       "latest": {
         "versionName": "2.9.16",
-        "versionCode": 209160005,
-        "sha256": "f67eb5b57d2da75a6758fc0b41c42adef1571cf4d7448eac17f1fdf8437cbe29",
-        "fileSize": 28690032,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.16-209160005-unsigned.ipa",
+        "versionCode": 209160010,
+        "sha256": "c1a4953788ba1f9d35128659ec02dedefadb20fa4d8e36a7bffa7e008a10273f",
+        "fileSize": 28721154,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.16-209160010-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.16-209160005-unsigned.ipa?v=f67eb5b5",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.16-209160005-unsigned.ipa"
+          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.16-209160010-unsigned.ipa?v=c1a49537",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.16-209160010-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.16 (Build 209160005) · 测试版（同步稳定版 · 未签名自签包） · IOS端新增左侧侧滑返回。**修复行程地图侧滑卡在半屏。修复地图透出到左侧首页 3D 车模区域** · commit 12cbb00e56de",
-        "publishedAt": "2026-12-22T03:43:42Z"
+        "changelog": "Qiri+ iOS v2.9.16 (Build 209160010) · 测试版（同步稳定版 · 未签名自签包） · IOS端左侧侧滑返回优化。**优化小bug** · commit 212dce856413",
+        "publishedAt": "2026-12-22T07:07:28Z"
       },
       "minSupportedVersionName": "2.9.16",
-      "minSupportedVersionCode": 209160005,
+      "minSupportedVersionCode": 209160010,
       "forceUpdateNotice": "修复 iOS 3D 车模背景黑框异常并优化首页整页滑动体验，请立即更新至 v2.9.15 (Build 209150010)"
     }
   }
