@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T09:51:35Z",
+  "updatedAt": "2026-12-22T11:42:52Z",
   "android": {
     "stable": {
       "latest": {
@@ -17,8 +17,8 @@
         "publishedAt": "2026-12-22T09:51:35Z"
       },
       "minSupportedVersionName": "2.9.16",
-      "minSupportedVersionCode": 209160010,
-      "forceUpdateNotice": "修复 iOS 3D 车模背景黑框异常并优化首页整页滑动体验，请立即更新至 v2.9.15 (Build 209150010)"
+      "minSupportedVersionCode": 209160012,
+      "forceUpdateNotice": "安全升级与性能优化（侧滑返回体验、地图离线缓存与安全鉴权升级），请立即更新至 v2.9.16 (Build 209160012)"
     },
     "beta": {
       "latest": {
@@ -35,8 +35,8 @@
         "publishedAt": "2026-12-22T09:40:40Z"
       },
       "minSupportedVersionName": "2.9.16",
-      "minSupportedVersionCode": 209160010,
-      "forceUpdateNotice": "修复 iOS 3D 车模背景黑框异常并优化首页整页滑动体验，请立即更新至 v2.9.15 (Build 209150010)"
+      "minSupportedVersionCode": 209160012,
+      "forceUpdateNotice": "安全升级与性能优化（侧滑返回体验、地图离线缓存与安全鉴权升级），请立即更新至 v2.9.16 (Build 209160012)"
     }
   },
   "ios": {
@@ -55,8 +55,8 @@
         "publishedAt": "2026-12-22T09:51:35Z"
       },
       "minSupportedVersionName": "2.9.16",
-      "minSupportedVersionCode": 209160010,
-      "forceUpdateNotice": "修复 iOS 3D 车模背景黑框异常并优化首页整页滑动体验，请立即更新至 v2.9.15 (Build 209150010)"
+      "minSupportedVersionCode": 209160012,
+      "forceUpdateNotice": "安全升级与性能优化（侧滑返回体验、地图离线缓存与安全鉴权升级），请立即更新至 v2.9.16 (Build 209160012)"
     },
     "beta": {
       "latest": {
@@ -73,8 +73,8 @@
         "publishedAt": "2026-12-22T09:40:40Z"
       },
       "minSupportedVersionName": "2.9.16",
-      "minSupportedVersionCode": 209160010,
-      "forceUpdateNotice": "修复 iOS 3D 车模背景黑框异常并优化首页整页滑动体验，请立即更新至 v2.9.15 (Build 209150010)"
+      "minSupportedVersionCode": 209160012,
+      "forceUpdateNotice": "安全升级与性能优化（侧滑返回体验、地图离线缓存与安全鉴权升级），请立即更新至 v2.9.16 (Build 209160012)"
     }
   }
 }
