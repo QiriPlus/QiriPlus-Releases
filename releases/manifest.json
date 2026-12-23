@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T07:28:47Z",
+  "updatedAt": "2026-12-23T07:45:37Z",
   "android": {
     "stable": {
       "latest": {
         "versionName": "2.9.16",
-        "versionCode": 209160014,
-        "sha256": "c35daac0d322fc77f308edc491dd868a0672fc4620a1fdaadf7c16b9bf67c142",
-        "fileSize": 5482530,
+        "versionCode": 209160017,
+        "sha256": "49a8a76a0649287edf2986d8497d671456ee3a844f3f69a421761cd68a4c934f",
+        "fileSize": 5482526,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=c35daac0",
+          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=49a8a76a",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk"
         ],
-        "changelog": "Qiri+ v2.9.16 (Build 209160014) · 稳定版 · 修复iOS蓝牙删除旧配对后不弹配对框问题，并兼容部分车端T-Box 0x80返回result=00的蓝牙会话 · commit 60ce391c89ef",
-        "publishedAt": "2026-12-22T14:31:45Z"
+        "changelog": "Qiri+ v2.9.16 (Build 209160017) · 稳定版 · 危险后备箱/尾门开启强制二次确认：App内3s琥珀色原地圆环确认+防抖，小组件/Siri/Watch全入口覆盖，免PIN路径fail-closed · commit 92169c42b72b",
+        "publishedAt": "2026-12-23T07:45:37Z"
       },
       "minSupportedVersionName": "2.9.16",
-      "minSupportedVersionCode": 209160014,
+      "minSupportedVersionCode": 209160017,
       "forceUpdateNotice": "修复 iOS 蓝牙重连与部分车型 T-Box 兼容问题，请立即更新至 v2.9.16 (Build 209160014)",
       "forceUpdate": true
     },
@@ -45,19 +45,19 @@
     "stable": {
       "latest": {
         "versionName": "2.9.16",
-        "versionCode": 209160014,
-        "sha256": "1d306effbc42f4a3d48decb0c5ff094390826a592eedc9759822eaa5ef7add0e",
-        "fileSize": 28766385,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.16-209160014-unsigned.ipa",
+        "versionCode": 209160017,
+        "sha256": "e04ac817df329c973658ea34d22faa80cf121631bbf3d2f967948f2b92d93585",
+        "fileSize": 28853049,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.16-209160017-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.16-209160014-unsigned.ipa?v=1d306eff",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.16-209160014-unsigned.ipa"
+          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.16-209160017-unsigned.ipa?v=e04ac817",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.16-209160017-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.16 (Build 209160014) · 稳定版（未签名自签包） · 修复iOS蓝牙删除旧配对后不弹配对框问题，并兼容部分车端T-Box 0x80返回result=00的蓝牙会话 · commit 60ce391c89ef",
-        "publishedAt": "2026-12-22T14:31:45Z"
+        "changelog": "Qiri+ iOS v2.9.16 (Build 209160017) · 稳定版（未签名自签包） · 危险后备箱/尾门开启强制二次确认：App内3s琥珀色原地圆环确认+防抖，小组件/Siri/Watch全入口覆盖，免PIN路径fail-closed · commit 92169c42b72b",
+        "publishedAt": "2026-12-23T07:45:37Z"
       },
       "minSupportedVersionName": "2.9.16",
-      "minSupportedVersionCode": 209160014,
+      "minSupportedVersionCode": 209160017,
       "forceUpdateNotice": "修复 iOS 蓝牙重连与部分车型 T-Box 兼容问题，请立即更新至 v2.9.16 (Build 209160014)",
       "forceUpdate": true
     },
