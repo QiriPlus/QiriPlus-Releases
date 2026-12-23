@@ -1,43 +1,43 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T07:45:37Z",
+  "updatedAt": "2026-12-23T08:10:28Z",
   "android": {
     "stable": {
       "latest": {
         "versionName": "2.9.16",
         "versionCode": 209160017,
-        "sha256": "49a8a76a0649287edf2986d8497d671456ee3a844f3f69a421761cd68a4c934f",
-        "fileSize": 5482526,
+        "sha256": "eaef5f30cbe1fdf3aaaae8353ed13325aa7aadc356f3310f0efc63a868876af5",
+        "fileSize": 5482531,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=49a8a76a",
+          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=eaef5f30",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk"
         ],
-        "changelog": "Qiri+ v2.9.16 (Build 209160017) · 稳定版 · 危险后备箱/尾门开启强制二次确认：App内3s琥珀色原地圆环确认+防抖，小组件/Siri/Watch全入口覆盖，免PIN路径fail-closed · commit 92169c42b72b",
-        "publishedAt": "2026-12-23T07:45:37Z"
+        "changelog": "Qiri+ v2.9.16 (Build 209160017) · 稳定版 · 危险后备箱/尾门开启强制二次确认：App内3s琥珀色原地圆环确认+防抖，小组件/Siri/Watch全入口覆盖，免PIN路径fail-closed；beta包默认走beta更新通道 · commit 92169c42b72b",
+        "publishedAt": "2026-12-23T08:10:28Z"
       },
       "minSupportedVersionName": "2.9.16",
       "minSupportedVersionCode": 209160017,
-      "forceUpdateNotice": "修复 iOS 蓝牙重连与部分车型 T-Box 兼容问题，请立即更新至 v2.9.16 (Build 209160014)",
+      "forceUpdateNotice": "危险后备箱/尾门开启强制二次确认：App内3s琥珀色原地圆环确认+防抖，小组件/Siri/Watch全入口覆盖，免PIN路径fail-closed；beta包默认走beta更新通道，请立即更新至 v2.9.16 (Build 209160017)",
       "forceUpdate": true
     },
     "beta": {
       "latest": {
         "versionName": "2.9.16",
-        "versionCode": 209160016,
-        "sha256": "00a2821adf4b11e98f29d89eeaad903141974ee8f94f086ee3b86d6c38290f5f",
-        "fileSize": 5482539,
+        "versionCode": 209160017,
+        "sha256": "31fdf1602c294b3bf68cf9c28ae9e9eb2e19c27063e6f0d0bd2543ba04efa80a",
+        "fileSize": 5482546,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=00a2821a",
+          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=31fdf160",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk"
         ],
-        "changelog": "Qiri+ v2.9.16 (Build 209160016) · 测试版 · 后备箱二次确认打磨：确认态文案精简为「确认」、配色改为琥珀温和告警、关闭PIN提示去除冗余 · commit 60ce391c89ef",
-        "publishedAt": "2026-12-23T07:28:47Z"
+        "changelog": "Qiri+ v2.9.16 (Build 209160017) · 测试版 · 危险后备箱/尾门开启强制二次确认：App内3s琥珀色原地圆环确认+防抖，小组件/Siri/Watch全入口覆盖，免PIN路径fail-closed；beta包默认走beta更新通道 · commit 92169c42b72b",
+        "publishedAt": "2026-12-23T08:10:28Z"
       },
       "minSupportedVersionName": "2.9.16",
-      "minSupportedVersionCode": 209160014,
-      "forceUpdateNotice": "修复 iOS 蓝牙重连与部分车型 T-Box 兼容问题，请立即更新至 v2.9.16 (Build 209160014)",
+      "minSupportedVersionCode": 209160017,
+      "forceUpdateNotice": "危险后备箱/尾门开启强制二次确认：App内3s琥珀色原地圆环确认+防抖，小组件/Siri/Watch全入口覆盖，免PIN路径fail-closed；beta包默认走beta更新通道，请立即更新至 v2.9.16 (Build 209160017)",
       "forceUpdate": true
     }
   },
@@ -46,38 +46,38 @@
       "latest": {
         "versionName": "2.9.16",
         "versionCode": 209160017,
-        "sha256": "e04ac817df329c973658ea34d22faa80cf121631bbf3d2f967948f2b92d93585",
-        "fileSize": 28853049,
+        "sha256": "71c78c1fb491b76ffc2b928e80e7f4c7ec8e628e48a2fdcc3729604c2ccda721",
+        "fileSize": 28853909,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.16-209160017-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.16-209160017-unsigned.ipa?v=e04ac817",
+          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.16-209160017-unsigned.ipa?v=71c78c1f",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.16-209160017-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.16 (Build 209160017) · 稳定版（未签名自签包） · 危险后备箱/尾门开启强制二次确认：App内3s琥珀色原地圆环确认+防抖，小组件/Siri/Watch全入口覆盖，免PIN路径fail-closed · commit 92169c42b72b",
-        "publishedAt": "2026-12-23T07:45:37Z"
+        "changelog": "Qiri+ iOS v2.9.16 (Build 209160017) · 稳定版（未签名自签包） · 危险后备箱/尾门开启强制二次确认：App内3s琥珀色原地圆环确认+防抖，小组件/Siri/Watch全入口覆盖，免PIN路径fail-closed；beta包默认走beta更新通道 · commit 92169c42b72b",
+        "publishedAt": "2026-12-23T08:10:28Z"
       },
       "minSupportedVersionName": "2.9.16",
       "minSupportedVersionCode": 209160017,
-      "forceUpdateNotice": "修复 iOS 蓝牙重连与部分车型 T-Box 兼容问题，请立即更新至 v2.9.16 (Build 209160014)",
+      "forceUpdateNotice": "危险后备箱/尾门开启强制二次确认：App内3s琥珀色原地圆环确认+防抖，小组件/Siri/Watch全入口覆盖，免PIN路径fail-closed；beta包默认走beta更新通道，请立即更新至 v2.9.16 (Build 209160017)",
       "forceUpdate": true
     },
     "beta": {
       "latest": {
         "versionName": "2.9.16",
-        "versionCode": 209160014,
-        "sha256": "1d306effbc42f4a3d48decb0c5ff094390826a592eedc9759822eaa5ef7add0e",
-        "fileSize": 28766385,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.16-209160014-unsigned.ipa",
+        "versionCode": 209160017,
+        "sha256": "cbe6e69f6196fe7799007d26cbdaba9273ad04421a25e22e29129080fd85e102",
+        "fileSize": 28732326,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.16-209160017-beta-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.16-209160014-unsigned.ipa?v=1d306eff",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.16-209160014-unsigned.ipa"
+          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.16-209160017-beta-unsigned.ipa?v=cbe6e69f",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.16-209160017-beta-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.16 (Build 209160014) · 测试版（同步稳定版 · 未签名自签包） · 修复iOS蓝牙删除旧配对后不弹配对框问题，并兼容部分车端T-Box 0x80返回result=00的蓝牙会话 · commit 60ce391c89ef",
-        "publishedAt": "2026-12-22T14:31:45Z"
+        "changelog": "Qiri+ iOS v2.9.16 (Build 209160017) · 测试版（未签名自签包） · 危险后备箱/尾门开启强制二次确认：App内3s琥珀色原地圆环确认+防抖，小组件/Siri/Watch全入口覆盖，免PIN路径fail-closed；beta包默认走beta更新通道 · commit 92169c42b72b",
+        "publishedAt": "2026-12-23T08:10:28Z"
       },
       "minSupportedVersionName": "2.9.16",
-      "minSupportedVersionCode": 209160014,
-      "forceUpdateNotice": "修复 iOS 蓝牙重连与部分车型 T-Box 兼容问题，请立即更新至 v2.9.16 (Build 209160014)",
+      "minSupportedVersionCode": 209160017,
+      "forceUpdateNotice": "危险后备箱/尾门开启强制二次确认：App内3s琥珀色原地圆环确认+防抖，小组件/Siri/Watch全入口覆盖，免PIN路径fail-closed；beta包默认走beta更新通道，请立即更新至 v2.9.16 (Build 209160017)",
       "forceUpdate": true
     }
   }
