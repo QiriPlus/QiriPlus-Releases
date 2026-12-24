@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T15:17:06Z",
+  "updatedAt": "2026-12-24T16:15:33Z",
   "android": {
     "stable": {
       "latest": {
         "versionName": "2.9.17",
-        "versionCode": 209170001,
-        "sha256": "0c17c573c94c98ee4f56bb4b07cd0a10b7ea3be0131170d36daea29c0be8b752",
-        "fileSize": 5601542,
+        "versionCode": 209170002,
+        "sha256": "096945bd3430d1a8d9e680f77ba4de0e09c17ff499d12e3cb1f83bb2b1d56857",
+        "fileSize": 5601537,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=0c17c573",
+          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=096945bd",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk"
         ],
-        "changelog": "Qiri+ v2.9.17 (Build 209170001) · 稳定版 · 修复下拉展开甲板时 3D 模型偶发卡住问题 · commit 41c119f3d173",
-        "publishedAt": "2026-12-24T15:17:06Z"
+        "changelog": "Qiri+ v2.9.17 (Build 209170002) · 稳定版 · 优化顶部公告抽屉样式，支持抽屉统一关闭、Toast 自定义时长与启动重复提醒 · commit b6834434b676",
+        "publishedAt": "2026-12-24T16:15:33Z"
       },
       "minSupportedVersionName": "2.9.17",
-      "minSupportedVersionCode": 209170001,
-      "forceUpdateNotice": "修复下拉展开甲板时 3D 模型偶发卡住问题，请立即更新至 v2.9.17 (Build 209170001)",
+      "minSupportedVersionCode": 209170002,
+      "forceUpdateNotice": "优化顶部公告抽屉样式，支持抽屉统一关闭、Toast 自定义时长与启动重复提醒，请立即更新至 v2.9.17 (Build 209170002)",
       "forceUpdate": true
     },
     "beta": {
@@ -36,8 +36,8 @@
         "publishedAt": "2026-12-23T08:10:28Z"
       },
       "minSupportedVersionName": "2.9.17",
-      "minSupportedVersionCode": 209170001,
-      "forceUpdateNotice": "修复下拉展开甲板时 3D 模型偶发卡住问题，请立即更新至 v2.9.17 (Build 209170001)",
+      "minSupportedVersionCode": 209170002,
+      "forceUpdateNotice": "优化顶部公告抽屉样式，支持抽屉统一关闭、Toast 自定义时长与启动重复提醒，请立即更新至 v2.9.17 (Build 209170002)",
       "forceUpdate": true
     }
   },
@@ -45,20 +45,20 @@
     "stable": {
       "latest": {
         "versionName": "2.9.17",
-        "versionCode": 209170001,
-        "sha256": "2e61780433f3b0b1eec8bd248426b24d7cf8950c4eaa17c759126e109da56c2b",
-        "fileSize": 28407162,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.17-209170001-unsigned.ipa",
+        "versionCode": 209170002,
+        "sha256": "61725e4d5fc5865461502cb2660af8dce20f66c95ccb042df118f89beec5c2b7",
+        "fileSize": 28406049,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.17-209170002-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.17-209170001-unsigned.ipa?v=2e617804",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.17-209170001-unsigned.ipa"
+          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.17-209170002-unsigned.ipa?v=61725e4d",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.17-209170002-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.17 (Build 209170001) · 稳定版（未签名自签包） · 修复下拉展开甲板时 3D 模型偶发卡住问题 · commit 41c119f3d173",
-        "publishedAt": "2026-12-24T15:17:06Z"
+        "changelog": "Qiri+ iOS v2.9.17 (Build 209170002) · 稳定版（未签名自签包） · 优化顶部公告抽屉样式，支持抽屉统一关闭、Toast 自定义时长与启动重复提醒 · commit b6834434b676",
+        "publishedAt": "2026-12-24T16:15:33Z"
       },
       "minSupportedVersionName": "2.9.17",
-      "minSupportedVersionCode": 209170001,
-      "forceUpdateNotice": "修复下拉展开甲板时 3D 模型偶发卡住问题，请立即更新至 v2.9.17 (Build 209170001)",
+      "minSupportedVersionCode": 209170002,
+      "forceUpdateNotice": "优化顶部公告抽屉样式，支持抽屉统一关闭、Toast 自定义时长与启动重复提醒，请立即更新至 v2.9.17 (Build 209170002)",
       "forceUpdate": true
     },
     "beta": {
@@ -76,8 +76,8 @@
         "publishedAt": "2026-12-23T08:10:28Z"
       },
       "minSupportedVersionName": "2.9.17",
-      "minSupportedVersionCode": 209170001,
-      "forceUpdateNotice": "修复下拉展开甲板时 3D 模型偶发卡住问题，请立即更新至 v2.9.17 (Build 209170001)",
+      "minSupportedVersionCode": 209170002,
+      "forceUpdateNotice": "优化顶部公告抽屉样式，支持抽屉统一关闭、Toast 自定义时长与启动重复提醒，请立即更新至 v2.9.17 (Build 209170002)",
       "forceUpdate": true
     }
   }
