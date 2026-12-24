@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T07:32:41Z",
+  "updatedAt": "2026-12-24T15:17:06Z",
   "android": {
     "stable": {
       "latest": {
-        "versionName": "2.9.16",
-        "versionCode": 209160019,
-        "sha256": "692ce4212ed2cfa7c0999a55de224f960935aecf4648cc2cf266664562c1464c",
-        "fileSize": 5601541,
+        "versionName": "2.9.17",
+        "versionCode": 209170001,
+        "sha256": "0c17c573c94c98ee4f56bb4b07cd0a10b7ea3be0131170d36daea29c0be8b752",
+        "fileSize": 5601542,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=692ce421",
+          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=0c17c573",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk"
         ],
-        "changelog": "Qiri+ v2.9.16 (Build 209160019) · 稳定版 · 优化公告展示样式（支持上下抽屉/全屏/通知中心/Toast），升级遥测批量加密上报与行驶数据统计，新增后端通信 SSL Pinning 防抓包 · commit 41c119f3d173",
-        "publishedAt": "2026-12-24T07:32:41Z"
+        "changelog": "Qiri+ v2.9.17 (Build 209170001) · 稳定版 · 修复下拉展开甲板时 3D 模型偶发卡住问题 · commit 41c119f3d173",
+        "publishedAt": "2026-12-24T15:17:06Z"
       },
-      "minSupportedVersionName": "2.9.16",
-      "minSupportedVersionCode": 209160019,
-      "forceUpdateNotice": "本次更新包含公告新样式、遥测批量加密上报与后端 SSL Pinning 安全加固，请立即更新至 v2.9.16 (Build 209160019)",
+      "minSupportedVersionName": "2.9.17",
+      "minSupportedVersionCode": 209170001,
+      "forceUpdateNotice": "修复下拉展开甲板时 3D 模型偶发卡住问题，请立即更新至 v2.9.17 (Build 209170001)",
       "forceUpdate": true
     },
     "beta": {
@@ -35,30 +35,30 @@
         "changelog": "Qiri+ v2.9.16 (Build 209160017) · 测试版 · 危险后备箱/尾门开启强制二次确认：App内3s琥珀色原地圆环确认+防抖，小组件/Siri/Watch全入口覆盖，免PIN路径fail-closed；beta包默认走beta更新通道 · commit 92169c42b72b",
         "publishedAt": "2026-12-23T08:10:28Z"
       },
-      "minSupportedVersionName": "2.9.16",
-      "minSupportedVersionCode": 209160019,
-      "forceUpdateNotice": "本次更新包含公告新样式、遥测批量加密上报与后端 SSL Pinning 安全加固，请立即更新至 v2.9.16 (Build 209160019)",
+      "minSupportedVersionName": "2.9.17",
+      "minSupportedVersionCode": 209170001,
+      "forceUpdateNotice": "修复下拉展开甲板时 3D 模型偶发卡住问题，请立即更新至 v2.9.17 (Build 209170001)",
       "forceUpdate": true
     }
   },
   "ios": {
     "stable": {
       "latest": {
-        "versionName": "2.9.16",
-        "versionCode": 209160019,
-        "sha256": "b7d1245b65e7ab5ddc50c5f0b92d3e17028ab0ce56869174e03b109362b3973c",
-        "fileSize": 28405529,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.16-209160019-unsigned.ipa",
+        "versionName": "2.9.17",
+        "versionCode": 209170001,
+        "sha256": "2e61780433f3b0b1eec8bd248426b24d7cf8950c4eaa17c759126e109da56c2b",
+        "fileSize": 28407162,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.17-209170001-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.16-209160019-unsigned.ipa?v=b7d1245b",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.16-209160019-unsigned.ipa"
+          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.17-209170001-unsigned.ipa?v=2e617804",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.17-209170001-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.16 (Build 209160019) · 稳定版（未签名自签包） · 优化公告展示样式（支持上下抽屉/全屏/通知中心/Toast），升级遥测批量加密上报与行驶数据统计，新增后端通信 SSL Pinning 防抓包 · commit 41c119f3d173",
-        "publishedAt": "2026-12-24T07:32:41Z"
+        "changelog": "Qiri+ iOS v2.9.17 (Build 209170001) · 稳定版（未签名自签包） · 修复下拉展开甲板时 3D 模型偶发卡住问题 · commit 41c119f3d173",
+        "publishedAt": "2026-12-24T15:17:06Z"
       },
-      "minSupportedVersionName": "2.9.16",
-      "minSupportedVersionCode": 209160019,
-      "forceUpdateNotice": "本次更新包含公告新样式、遥测批量加密上报与后端 SSL Pinning 安全加固，请立即更新至 v2.9.16 (Build 209160019)",
+      "minSupportedVersionName": "2.9.17",
+      "minSupportedVersionCode": 209170001,
+      "forceUpdateNotice": "修复下拉展开甲板时 3D 模型偶发卡住问题，请立即更新至 v2.9.17 (Build 209170001)",
       "forceUpdate": true
     },
     "beta": {
@@ -75,9 +75,9 @@
         "changelog": "Qiri+ iOS v2.9.16 (Build 209160017) · 测试版（未签名自签包） · 危险后备箱/尾门开启强制二次确认：App内3s琥珀色原地圆环确认+防抖，小组件/Siri/Watch全入口覆盖，免PIN路径fail-closed；beta包默认走beta更新通道 · commit 92169c42b72b",
         "publishedAt": "2026-12-23T08:10:28Z"
       },
-      "minSupportedVersionName": "2.9.16",
-      "minSupportedVersionCode": 209160019,
-      "forceUpdateNotice": "本次更新包含公告新样式、遥测批量加密上报与后端 SSL Pinning 安全加固，请立即更新至 v2.9.16 (Build 209160019)",
+      "minSupportedVersionName": "2.9.17",
+      "minSupportedVersionCode": 209170001,
+      "forceUpdateNotice": "修复下拉展开甲板时 3D 模型偶发卡住问题，请立即更新至 v2.9.17 (Build 209170001)",
       "forceUpdate": true
     }
   }
