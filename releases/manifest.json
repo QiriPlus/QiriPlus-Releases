@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T08:10:28Z",
+  "updatedAt": "2026-12-24T05:03:25Z",
   "android": {
     "stable": {
       "latest": {
         "versionName": "2.9.16",
-        "versionCode": 209160017,
-        "sha256": "eaef5f30cbe1fdf3aaaae8353ed13325aa7aadc356f3310f0efc63a868876af5",
-        "fileSize": 5482531,
+        "versionCode": 209160018,
+        "sha256": "e59719c8b0c5b4053af72572bc4974a4e0cf4fd427660ba5d7bda0447567e9b2",
+        "fileSize": 5585153,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=eaef5f30",
+          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=e59719c8",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk"
         ],
-        "changelog": "Qiri+ v2.9.16 (Build 209160017) · 稳定版 · 危险后备箱/尾门开启强制二次确认：App内3s琥珀色原地圆环确认+防抖，小组件/Siri/Watch全入口覆盖，免PIN路径fail-closed；beta包默认走beta更新通道 · commit 92169c42b72b",
-        "publishedAt": "2026-12-23T08:10:28Z"
+        "changelog": "Qiri+ v2.9.16 (Build 209160018) · 稳定版 · 升级 Compose Multiplatform 1.10.3 修复 iOS 部分机型文字字形异常；优化 iOS 3D 入场流畅度（不透明 WebGL/WKWebView、固定入场 DPR、合并车位标线与无损优化车模） · commit 8495cbf76fde",
+        "publishedAt": "2026-12-24T05:03:25Z"
       },
       "minSupportedVersionName": "2.9.16",
       "minSupportedVersionCode": 209160017,
@@ -45,16 +45,16 @@
     "stable": {
       "latest": {
         "versionName": "2.9.16",
-        "versionCode": 209160017,
-        "sha256": "71c78c1fb491b76ffc2b928e80e7f4c7ec8e628e48a2fdcc3729604c2ccda721",
-        "fileSize": 28853909,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.16-209160017-unsigned.ipa",
+        "versionCode": 209160018,
+        "sha256": "4313081db8472bb2b6e219f73863fa38bfa17115e7554e51ec4e52d4ccfe046b",
+        "fileSize": 28359381,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.16-209160018-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.16-209160017-unsigned.ipa?v=71c78c1f",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.16-209160017-unsigned.ipa"
+          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.16-209160018-unsigned.ipa?v=4313081d",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.16-209160018-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.16 (Build 209160017) · 稳定版（未签名自签包） · 危险后备箱/尾门开启强制二次确认：App内3s琥珀色原地圆环确认+防抖，小组件/Siri/Watch全入口覆盖，免PIN路径fail-closed；beta包默认走beta更新通道 · commit 92169c42b72b",
-        "publishedAt": "2026-12-23T08:10:28Z"
+        "changelog": "Qiri+ iOS v2.9.16 (Build 209160018) · 稳定版（未签名自签包） · 升级 Compose Multiplatform 1.10.3 修复 iOS 部分机型文字字形异常；优化 iOS 3D 入场流畅度（不透明 WebGL/WKWebView、固定入场 DPR、合并车位标线与无损优化车模） · commit 8495cbf76fde",
+        "publishedAt": "2026-12-24T05:03:25Z"
       },
       "minSupportedVersionName": "2.9.16",
       "minSupportedVersionCode": 209160017,
