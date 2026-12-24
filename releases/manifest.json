@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T05:03:25Z",
+  "updatedAt": "2026-12-24T07:32:41Z",
   "android": {
     "stable": {
       "latest": {
         "versionName": "2.9.16",
-        "versionCode": 209160018,
-        "sha256": "e59719c8b0c5b4053af72572bc4974a4e0cf4fd427660ba5d7bda0447567e9b2",
-        "fileSize": 5585153,
+        "versionCode": 209160019,
+        "sha256": "692ce4212ed2cfa7c0999a55de224f960935aecf4648cc2cf266664562c1464c",
+        "fileSize": 5601541,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=e59719c8",
+          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=692ce421",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk"
         ],
-        "changelog": "Qiri+ v2.9.16 (Build 209160018) · 稳定版 · 升级 Compose Multiplatform 1.10.3 修复 iOS 部分机型文字字形异常；优化 iOS 3D 入场流畅度（不透明 WebGL/WKWebView、固定入场 DPR、合并车位标线与无损优化车模） · commit 8495cbf76fde",
-        "publishedAt": "2026-12-24T05:03:25Z"
+        "changelog": "Qiri+ v2.9.16 (Build 209160019) · 稳定版 · 优化公告展示样式（支持上下抽屉/全屏/通知中心/Toast），升级遥测批量加密上报与行驶数据统计，新增后端通信 SSL Pinning 防抓包 · commit 41c119f3d173",
+        "publishedAt": "2026-12-24T07:32:41Z"
       },
       "minSupportedVersionName": "2.9.16",
-      "minSupportedVersionCode": 209160017,
-      "forceUpdateNotice": "危险后备箱/尾门开启强制二次确认：App内3s琥珀色原地圆环确认+防抖，小组件/Siri/Watch全入口覆盖，免PIN路径fail-closed；beta包默认走beta更新通道，请立即更新至 v2.9.16 (Build 209160017)",
+      "minSupportedVersionCode": 209160019,
+      "forceUpdateNotice": "本次更新包含公告新样式、遥测批量加密上报与后端 SSL Pinning 安全加固，请立即更新至 v2.9.16 (Build 209160019)",
       "forceUpdate": true
     },
     "beta": {
@@ -36,8 +36,8 @@
         "publishedAt": "2026-12-23T08:10:28Z"
       },
       "minSupportedVersionName": "2.9.16",
-      "minSupportedVersionCode": 209160017,
-      "forceUpdateNotice": "危险后备箱/尾门开启强制二次确认：App内3s琥珀色原地圆环确认+防抖，小组件/Siri/Watch全入口覆盖，免PIN路径fail-closed；beta包默认走beta更新通道，请立即更新至 v2.9.16 (Build 209160017)",
+      "minSupportedVersionCode": 209160019,
+      "forceUpdateNotice": "本次更新包含公告新样式、遥测批量加密上报与后端 SSL Pinning 安全加固，请立即更新至 v2.9.16 (Build 209160019)",
       "forceUpdate": true
     }
   },
@@ -45,20 +45,20 @@
     "stable": {
       "latest": {
         "versionName": "2.9.16",
-        "versionCode": 209160018,
-        "sha256": "4313081db8472bb2b6e219f73863fa38bfa17115e7554e51ec4e52d4ccfe046b",
-        "fileSize": 28359381,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.16-209160018-unsigned.ipa",
+        "versionCode": 209160019,
+        "sha256": "b7d1245b65e7ab5ddc50c5f0b92d3e17028ab0ce56869174e03b109362b3973c",
+        "fileSize": 28405529,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.16-209160019-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.16-209160018-unsigned.ipa?v=4313081d",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.16-209160018-unsigned.ipa"
+          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.16-209160019-unsigned.ipa?v=b7d1245b",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.16-209160019-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.16 (Build 209160018) · 稳定版（未签名自签包） · 升级 Compose Multiplatform 1.10.3 修复 iOS 部分机型文字字形异常；优化 iOS 3D 入场流畅度（不透明 WebGL/WKWebView、固定入场 DPR、合并车位标线与无损优化车模） · commit 8495cbf76fde",
-        "publishedAt": "2026-12-24T05:03:25Z"
+        "changelog": "Qiri+ iOS v2.9.16 (Build 209160019) · 稳定版（未签名自签包） · 优化公告展示样式（支持上下抽屉/全屏/通知中心/Toast），升级遥测批量加密上报与行驶数据统计，新增后端通信 SSL Pinning 防抓包 · commit 41c119f3d173",
+        "publishedAt": "2026-12-24T07:32:41Z"
       },
       "minSupportedVersionName": "2.9.16",
-      "minSupportedVersionCode": 209160017,
-      "forceUpdateNotice": "危险后备箱/尾门开启强制二次确认：App内3s琥珀色原地圆环确认+防抖，小组件/Siri/Watch全入口覆盖，免PIN路径fail-closed；beta包默认走beta更新通道，请立即更新至 v2.9.16 (Build 209160017)",
+      "minSupportedVersionCode": 209160019,
+      "forceUpdateNotice": "本次更新包含公告新样式、遥测批量加密上报与后端 SSL Pinning 安全加固，请立即更新至 v2.9.16 (Build 209160019)",
       "forceUpdate": true
     },
     "beta": {
@@ -76,8 +76,8 @@
         "publishedAt": "2026-12-23T08:10:28Z"
       },
       "minSupportedVersionName": "2.9.16",
-      "minSupportedVersionCode": 209160017,
-      "forceUpdateNotice": "危险后备箱/尾门开启强制二次确认：App内3s琥珀色原地圆环确认+防抖，小组件/Siri/Watch全入口覆盖，免PIN路径fail-closed；beta包默认走beta更新通道，请立即更新至 v2.9.16 (Build 209160017)",
+      "minSupportedVersionCode": 209160019,
+      "forceUpdateNotice": "本次更新包含公告新样式、遥测批量加密上报与后端 SSL Pinning 安全加固，请立即更新至 v2.9.16 (Build 209160019)",
       "forceUpdate": true
     }
   }
