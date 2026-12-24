@@ -1,0 +1,174 @@
+name: Validate & Publish 3D Models
+
+on:
+  pull_request:
+    paths:
+      - "models/**"
+  push:
+    branches:
+      - main
+    paths:
+      - "models/**"
+  workflow_dispatch:
+
+concurrency:
+  group: publish-models-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  validate-models:
+    name: Validate models/ & manifest.json
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Validate manifest.json and GLB assets
+        shell: bash
+        run: |
+          python3 - << 'PYEOF'
+          import hashlib, json, os, sys
+
+          manifest_path = "models/manifest.json"
+          if not os.path.isfile(manifest_path):
+              print("::error::Missing models/manifest.json")
+              sys.exit(1)
+
+          with open(manifest_path, "r", encoding="utf-8") as f:
+              manifest = json.load(f)
+
+          models = manifest.get("models")
+          if not isinstance(models, dict) or not models:
+              print("::error::manifest.json must contain a non-empty 'models' object")
+              sys.exit(1)
+
+          errors = []
+          referenced_files = set()
+          for key, entry in models.items():
+              if not isinstance(entry, dict):
+                  errors.append(f"models.{key}: must be an object")
+                  continue
+              file_name = entry.get("file") or f"{key}.glb"
+              if "/" in file_name or "\\" in file_name or not file_name.endswith(".glb"):
+                  errors.append(f"models.{key}: invalid file name '{file_name}'")
+                  continue
+              referenced_files.add(file_name)
+              glb_path = os.path.join("models", file_name)
+              if not os.path.isfile(glb_path):
+                  errors.append(f"models.{key}: missing file {glb_path}")
+                  continue
+
+              raw = open(glb_path, "rb").read()
+              if len(raw) < 12 or raw[:4] != b"glTF":
+                  errors.append(f"models.{key}: {glb_path} is not a valid binary glTF (.glb)")
+                  continue
+
+              actual_size = len(raw)
+              actual_sha = hashlib.sha256(raw).hexdigest()
+              declared_size = entry.get("sizeBytes")
+              declared_sha = (entry.get("sha256") or "").strip().lower()
+
+              if declared_size is not None and int(declared_size) != actual_size:
+                  errors.append(f"models.{key}: sizeBytes mismatch (manifest={declared_size}, actual={actual_size})")
+              if not declared_sha:
+                  errors.append(f"models.{key}: missing sha256 (actual={actual_sha})")
+              elif declared_sha != actual_sha:
+                  errors.append(f"models.{key}: sha256 mismatch (manifest={declared_sha}, actual={actual_sha})")
+
+          for fname in sorted(os.listdir("models")):
+              if fname.endswith(".glb") and fname not in referenced_files:
+                  errors.append(f"Unreferenced GLB in models/: {fname} (add it to models/manifest.json or remove it)")
+
+          if errors:
+              for err in errors:
+                  print(f"::error::{err}")
+              sys.exit(1)
+
+          print(f"Validated {len(models)} model(s) cleanly.")
+          PYEOF
+
+  publish-models:
+    name: Publish 3D Models to R2 & Purge CDN
+    needs: [validate-models]
+    if: ${{ github.event_name == 'push' || github.event_name == 'workflow_dispatch' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Upload GLB models & manifest.json to Cloudflare R2
+        shell: bash
+        env:
+          CF_ACCOUNT_ID: ${{ vars.CF_ACCOUNT_ID || '6549f671bfea2e4ed59edb9af89ad469' }}
+          CF_R2_BUCKET: ${{ vars.CF_R2_BUCKET || 'qiri-dl' }}
+          CF_ZONE_ID: ${{ vars.CF_ZONE_ID || '7f209c1a2b14e417a3e3b1d03d4c2dfd' }}
+          AWS_ACCESS_KEY_ID: ${{ secrets.CF_R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.CF_R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+          AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
+          CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ -z "${AWS_ACCESS_KEY_ID}" ] || [ -z "${AWS_SECRET_ACCESS_KEY}" ]; then
+            echo "::error::CF_R2_ACCESS_KEY_ID and CF_R2_SECRET_ACCESS_KEY secrets must be configured in QiriPlus-Releases."
+            exit 1
+          fi
+
+          R2_ENDPOINT="https://${CF_ACCOUNT_ID}.r2.cloudflarestorage.com"
+          R2_BASE="s3://${CF_R2_BUCKET}"
+
+          r2_cp() {
+            local src="$1"
+            local key="$2"
+            local content_type="$3"
+            local cache_control="$4"
+            echo "Uploading ${src} -> ${R2_BASE}/${key}"
+            for attempt in 1 2 3; do
+              if aws s3 cp "${src}" "${R2_BASE}/${key}" \
+                --endpoint-url "${R2_ENDPOINT}" \
+                --content-type "${content_type}" \
+                --cache-control "${cache_control}" \
+                --no-progress; then
+                return 0
+              fi
+              [ "${attempt}" -lt 3 ] && sleep 3
+            done
+            echo "::error::R2 upload failed after 3 attempts for ${key}"
+            return 1
+          }
+
+          shopt -s nullglob
+          for glb_file in models/*.glb; do
+            glb_name="$(basename "${glb_file}")"
+            r2_cp "${glb_file}" "models/${glb_name}" "model/gltf-binary" "public, max-age=300"
+          done
+          shopt -u nullglob
+
+          r2_cp "models/manifest.json" "models/manifest.json" \
+            "application/json; charset=utf-8" "public, max-age=60"
+
+          if [ -n "${CF_API_TOKEN}" ] && [ -n "${CF_ZONE_ID}" ]; then
+            PURGE_RESP="$(curl -sS --max-time 15 -X POST \
+              "https://api.cloudflare.com/client/v4/zones/${CF_ZONE_ID}/purge_cache" \
+              -H "Authorization: Bearer ${CF_API_TOKEN}" \
+              -H "Content-Type: application/json" \
+              --data '{"files":["https://dl.flik6.net/models/manifest.json"]}' || true)"
+            echo "Cloudflare purge response: ${PURGE_RESP}"
+          fi
+
+      - name: Purge jsDelivr CDN cache
+        shell: bash
+        run: |
+          set -euo pipefail
+          TARGET_BRANCH="${GITHUB_REF_NAME:-main}"
+          for rel_path in models/manifest.json models/*.glb; do
+            [ -f "${rel_path}" ] || continue
+            PURGE_URL="https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@${TARGET_BRANCH}/${rel_path}"
+            echo "Purging jsDelivr: ${PURGE_URL}"
+            curl -fsS --max-time 15 "${PURGE_URL}" || echo "::warning::jsDelivr purge failed for ${rel_path}"
+            echo ""
+          done
