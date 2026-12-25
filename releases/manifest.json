@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T16:15:33Z",
+  "updatedAt": "2026-12-25T06:38:14Z",
   "android": {
     "stable": {
       "latest": {
@@ -23,17 +23,17 @@
     },
     "beta": {
       "latest": {
-        "versionName": "2.9.16",
-        "versionCode": 209160017,
-        "sha256": "31fdf1602c294b3bf68cf9c28ae9e9eb2e19c27063e6f0d0bd2543ba04efa80a",
-        "fileSize": 5482546,
+        "versionName": "2.9.17",
+        "versionCode": 209170004,
+        "sha256": "d28d607822cc5576014e1c05ccd5ef6fb75853c3fc360e43facff866518cf519",
+        "fileSize": 5634546,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=31fdf160",
+          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=d28d6078",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk"
         ],
-        "changelog": "Qiri+ v2.9.16 (Build 209160017) · 测试版 · 危险后备箱/尾门开启强制二次确认：App内3s琥珀色原地圆环确认+防抖，小组件/Siri/Watch全入口覆盖，免PIN路径fail-closed；beta包默认走beta更新通道 · commit 92169c42b72b",
-        "publishedAt": "2026-12-23T08:10:28Z"
+        "changelog": "Qiri+ v2.9.17 (Build 209170004) · 测试版 · 新增 NFC 贴一贴解锁（Android 标签匹配与 iOS 快捷指令蓝牙直连），默认智能切换、支持蓝牙超时网络兜底并与蓝牙无感互斥 · commit 4acd339eca26",
+        "publishedAt": "2026-12-25T06:38:14Z"
       },
       "minSupportedVersionName": "2.9.17",
       "minSupportedVersionCode": 209170002,
@@ -63,17 +63,17 @@
     },
     "beta": {
       "latest": {
-        "versionName": "2.9.16",
-        "versionCode": 209160017,
-        "sha256": "cbe6e69f6196fe7799007d26cbdaba9273ad04421a25e22e29129080fd85e102",
-        "fileSize": 28732326,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.16-209160017-beta-unsigned.ipa",
+        "versionName": "2.9.17",
+        "versionCode": 209170004,
+        "sha256": "81b90ba454ab886f1ac2f8f5f2522bf89f188aa4bb585371f5b766c8d78d8704",
+        "fileSize": 28617361,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.17-209170004-beta-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.16-209160017-beta-unsigned.ipa?v=cbe6e69f",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.16-209160017-beta-unsigned.ipa"
+          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.17-209170004-beta-unsigned.ipa?v=81b90ba4",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.17-209170004-beta-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.16 (Build 209160017) · 测试版（未签名自签包） · 危险后备箱/尾门开启强制二次确认：App内3s琥珀色原地圆环确认+防抖，小组件/Siri/Watch全入口覆盖，免PIN路径fail-closed；beta包默认走beta更新通道 · commit 92169c42b72b",
-        "publishedAt": "2026-12-23T08:10:28Z"
+        "changelog": "Qiri+ iOS v2.9.17 (Build 209170004) · 测试版（未签名自签包） · 新增 NFC 贴一贴解锁（Android 标签匹配与 iOS 快捷指令蓝牙直连），默认智能切换、支持蓝牙超时网络兜底并与蓝牙无感互斥 · commit 4acd339eca26",
+        "publishedAt": "2026-12-25T06:38:14Z"
       },
       "minSupportedVersionName": "2.9.17",
       "minSupportedVersionCode": 209170002,
