@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T06:38:14Z",
+  "updatedAt": "2026-12-25T06:49:57Z",
   "android": {
     "stable": {
       "latest": {
@@ -24,16 +24,16 @@
     "beta": {
       "latest": {
         "versionName": "2.9.17",
-        "versionCode": 209170004,
-        "sha256": "d28d607822cc5576014e1c05ccd5ef6fb75853c3fc360e43facff866518cf519",
-        "fileSize": 5634546,
+        "versionCode": 209170005,
+        "sha256": "8dd2a8bc066f754b8c6b0c25b23ae5ed4e630bfc66d5b2e73975c25470737c84",
+        "fileSize": 5634542,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=d28d6078",
+          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=8dd2a8bc",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk"
         ],
-        "changelog": "Qiri+ v2.9.17 (Build 209170004) · 测试版 · 新增 NFC 贴一贴解锁（Android 标签匹配与 iOS 快捷指令蓝牙直连），默认智能切换、支持蓝牙超时网络兜底并与蓝牙无感互斥 · commit 4acd339eca26",
-        "publishedAt": "2026-12-25T06:38:14Z"
+        "changelog": "Qiri+ v2.9.17 (Build 209170005) · 测试版 · 优化 NFC 解锁抽屉布局与命名，默认开启蓝牙超时自动改用网络控车 · commit c07f64e60a11",
+        "publishedAt": "2026-12-25T06:49:57Z"
       },
       "minSupportedVersionName": "2.9.17",
       "minSupportedVersionCode": 209170002,
