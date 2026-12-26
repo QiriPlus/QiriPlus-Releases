@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T08:01:21Z",
+  "updatedAt": "2026-12-26T08:19:43Z",
   "android": {
     "stable": {
       "latest": {
         "versionName": "2.9.17",
-        "versionCode": 209170006,
-        "sha256": "abff8fda00d2056cbf6e22dc2df89c708a2a7e4e81b8224e1f8544f26b74bf1b",
-        "fileSize": 5634539,
+        "versionCode": 209170007,
+        "sha256": "ece738dd35adf709e0816c2d533f84d3f1af3e35ef4a3c2f0620e07304734634",
+        "fileSize": 5634546,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=abff8fda",
+          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=ece738dd",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk"
         ],
-        "changelog": "Qiri+ v2.9.17 (Build 209170006) · 稳定版 · 修复 3D 模型丢失/热更异常及下滑展开甲板跟手卡顿问题 · commit 4871cbee3dce",
-        "publishedAt": "2026-12-26T08:01:21Z"
+        "changelog": "Qiri+ v2.9.17 (Build 209170007) · 稳定版 · 修复 3D 模型丢失/热更异常及下滑展开甲板跟手卡顿问题 · commit cec7bbcbd8ae",
+        "publishedAt": "2026-12-26T08:19:43Z"
       },
       "minSupportedVersionName": "2.9.17",
-      "minSupportedVersionCode": 209170002,
-      "forceUpdateNotice": "优化顶部公告抽屉样式，支持抽屉统一关闭、Toast 自定义时长与启动重复提醒，请立即更新至 v2.9.17 (Build 209170002)",
+      "minSupportedVersionCode": 209170007,
+      "forceUpdateNotice": "修复 3D 模型丢失/热更异常及下滑展开甲板跟手卡顿问题，请立即更新至 v2.9.17 (Build 209170007)",
       "forceUpdate": true
     },
     "beta": {
@@ -36,8 +36,8 @@
         "publishedAt": "2026-12-25T06:49:57Z"
       },
       "minSupportedVersionName": "2.9.17",
-      "minSupportedVersionCode": 209170002,
-      "forceUpdateNotice": "优化顶部公告抽屉样式，支持抽屉统一关闭、Toast 自定义时长与启动重复提醒，请立即更新至 v2.9.17 (Build 209170002)",
+      "minSupportedVersionCode": 209170007,
+      "forceUpdateNotice": "修复 3D 模型丢失/热更异常及下滑展开甲板跟手卡顿问题，请立即更新至 v2.9.17 (Build 209170007)",
       "forceUpdate": true
     }
   },
@@ -45,20 +45,20 @@
     "stable": {
       "latest": {
         "versionName": "2.9.17",
-        "versionCode": 209170006,
-        "sha256": "0520cd6115a7a6cf00c79f023644b5d5cad44b97dc2e287153401bc51baef9d9",
-        "fileSize": 28623688,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.17-209170006-unsigned.ipa",
+        "versionCode": 209170007,
+        "sha256": "33ba787b084ddae7bc8cc8cc3446b99289334d5e07d172ebc9572963b6fe706d",
+        "fileSize": 28636163,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.17-209170007-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.17-209170006-unsigned.ipa?v=0520cd61",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.17-209170006-unsigned.ipa"
+          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.17-209170007-unsigned.ipa?v=33ba787b",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.17-209170007-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.17 (Build 209170006) · 稳定版（未签名自签包） · 修复 3D 模型丢失/热更异常及下滑展开甲板跟手卡顿问题 · commit 4871cbee3dce",
-        "publishedAt": "2026-12-26T08:01:21Z"
+        "changelog": "Qiri+ iOS v2.9.17 (Build 209170007) · 稳定版（未签名自签包） · 修复 3D 模型丢失/热更异常及下滑展开甲板跟手卡顿问题 · commit cec7bbcbd8ae",
+        "publishedAt": "2026-12-26T08:19:43Z"
       },
       "minSupportedVersionName": "2.9.17",
-      "minSupportedVersionCode": 209170002,
-      "forceUpdateNotice": "优化顶部公告抽屉样式，支持抽屉统一关闭、Toast 自定义时长与启动重复提醒，请立即更新至 v2.9.17 (Build 209170002)",
+      "minSupportedVersionCode": 209170007,
+      "forceUpdateNotice": "修复 3D 模型丢失/热更异常及下滑展开甲板跟手卡顿问题，请立即更新至 v2.9.17 (Build 209170007)",
       "forceUpdate": true
     },
     "beta": {
@@ -76,8 +76,8 @@
         "publishedAt": "2026-12-25T06:38:14Z"
       },
       "minSupportedVersionName": "2.9.17",
-      "minSupportedVersionCode": 209170002,
-      "forceUpdateNotice": "优化顶部公告抽屉样式，支持抽屉统一关闭、Toast 自定义时长与启动重复提醒，请立即更新至 v2.9.17 (Build 209170002)",
+      "minSupportedVersionCode": 209170007,
+      "forceUpdateNotice": "修复 3D 模型丢失/热更异常及下滑展开甲板跟手卡顿问题，请立即更新至 v2.9.17 (Build 209170007)",
       "forceUpdate": true
     }
   }
