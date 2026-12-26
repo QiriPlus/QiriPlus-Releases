@@ -1,24 +1,24 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T08:19:43Z",
+  "updatedAt": "2026-12-26T09:35:19Z",
   "android": {
     "stable": {
       "latest": {
         "versionName": "2.9.17",
-        "versionCode": 209170007,
-        "sha256": "ece738dd35adf709e0816c2d533f84d3f1af3e35ef4a3c2f0620e07304734634",
-        "fileSize": 5634546,
+        "versionCode": 209170008,
+        "sha256": "1aaa466507960de3add6c848f35418ebce6203f198ccd9258a181a65863d0edf",
+        "fileSize": 5634545,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=ece738dd",
+          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=1aaa4665",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk"
         ],
-        "changelog": "Qiri+ v2.9.17 (Build 209170007) · 稳定版 · 修复 3D 模型丢失/热更异常及下滑展开甲板跟手卡顿问题 · commit cec7bbcbd8ae",
-        "publishedAt": "2026-12-26T08:19:43Z"
+        "changelog": "Qiri+ v2.9.17 (Build 209170008) · 稳定版 · 3D 渲染自愈与甲板跟手优化 · commit a79560a71230",
+        "publishedAt": "2026-12-26T09:35:19Z"
       },
       "minSupportedVersionName": "2.9.17",
-      "minSupportedVersionCode": 209170007,
-      "forceUpdateNotice": "修复 3D 模型丢失/热更异常及下滑展开甲板跟手卡顿问题，请立即更新至 v2.9.17 (Build 209170007)",
+      "minSupportedVersionCode": 209170008,
+      "forceUpdateNotice": "3D 渲染自愈与甲板跟手优化，请立即更新至 v2.9.17 (Build 209170008)",
       "forceUpdate": true
     },
     "beta": {
@@ -36,8 +36,8 @@
         "publishedAt": "2026-12-25T06:49:57Z"
       },
       "minSupportedVersionName": "2.9.17",
-      "minSupportedVersionCode": 209170007,
-      "forceUpdateNotice": "修复 3D 模型丢失/热更异常及下滑展开甲板跟手卡顿问题，请立即更新至 v2.9.17 (Build 209170007)",
+      "minSupportedVersionCode": 209170008,
+      "forceUpdateNotice": "3D 渲染自愈与甲板跟手优化，请立即更新至 v2.9.17 (Build 209170008)",
       "forceUpdate": true
     }
   },
@@ -45,20 +45,20 @@
     "stable": {
       "latest": {
         "versionName": "2.9.17",
-        "versionCode": 209170007,
-        "sha256": "33ba787b084ddae7bc8cc8cc3446b99289334d5e07d172ebc9572963b6fe706d",
-        "fileSize": 28636163,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.17-209170007-unsigned.ipa",
+        "versionCode": 209170008,
+        "sha256": "ee2a501101dc3667c0203371d96df70e9eb549a9c924842aefceda7266395fc8",
+        "fileSize": 28637331,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.17-209170008-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.17-209170007-unsigned.ipa?v=33ba787b",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.17-209170007-unsigned.ipa"
+          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.17-209170008-unsigned.ipa?v=ee2a5011",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.17-209170008-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.17 (Build 209170007) · 稳定版（未签名自签包） · 修复 3D 模型丢失/热更异常及下滑展开甲板跟手卡顿问题 · commit cec7bbcbd8ae",
-        "publishedAt": "2026-12-26T08:19:43Z"
+        "changelog": "Qiri+ iOS v2.9.17 (Build 209170008) · 稳定版（未签名自签包） · 3D 渲染自愈与甲板跟手优化 · commit a79560a71230",
+        "publishedAt": "2026-12-26T09:35:19Z"
       },
       "minSupportedVersionName": "2.9.17",
-      "minSupportedVersionCode": 209170007,
-      "forceUpdateNotice": "修复 3D 模型丢失/热更异常及下滑展开甲板跟手卡顿问题，请立即更新至 v2.9.17 (Build 209170007)",
+      "minSupportedVersionCode": 209170008,
+      "forceUpdateNotice": "3D 渲染自愈与甲板跟手优化，请立即更新至 v2.9.17 (Build 209170008)",
       "forceUpdate": true
     },
     "beta": {
@@ -76,8 +76,8 @@
         "publishedAt": "2026-12-25T06:38:14Z"
       },
       "minSupportedVersionName": "2.9.17",
-      "minSupportedVersionCode": 209170007,
-      "forceUpdateNotice": "修复 3D 模型丢失/热更异常及下滑展开甲板跟手卡顿问题，请立即更新至 v2.9.17 (Build 209170007)",
+      "minSupportedVersionCode": 209170008,
+      "forceUpdateNotice": "3D 渲染自愈与甲板跟手优化，请立即更新至 v2.9.17 (Build 209170008)",
       "forceUpdate": true
     }
   }
