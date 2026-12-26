@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T09:35:19Z",
+  "updatedAt": "2026-12-26T13:23:03Z",
   "android": {
     "stable": {
       "latest": {
         "versionName": "2.9.17",
-        "versionCode": 209170008,
-        "sha256": "1aaa466507960de3add6c848f35418ebce6203f198ccd9258a181a65863d0edf",
-        "fileSize": 5634545,
+        "versionCode": 209170009,
+        "sha256": "38cffeba3a072e732125920b32aeed8a1c2c4930076bbb2a83f66dbed8937f6b",
+        "fileSize": 5651889,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=1aaa4665",
+          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=38cffeba",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk"
         ],
-        "changelog": "Qiri+ v2.9.17 (Build 209170008) · 稳定版 · 3D 渲染自愈与甲板跟手优化 · commit a79560a71230",
-        "publishedAt": "2026-12-26T09:35:19Z"
+        "changelog": "Qiri+ v2.9.17 (Build 209170009) · 稳定版 · 小组件新增点击加载态、车控与刷新日志及震动反馈 · commit ae59bc2cd0c4",
+        "publishedAt": "2026-12-26T13:23:03Z"
       },
       "minSupportedVersionName": "2.9.17",
       "minSupportedVersionCode": 209170008,
@@ -45,16 +45,16 @@
     "stable": {
       "latest": {
         "versionName": "2.9.17",
-        "versionCode": 209170008,
-        "sha256": "ee2a501101dc3667c0203371d96df70e9eb549a9c924842aefceda7266395fc8",
-        "fileSize": 28637331,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.17-209170008-unsigned.ipa",
+        "versionCode": 209170009,
+        "sha256": "17adfdb6478c80eea3c60a0be547c2640ee609fb78be18cec405c45cd28f4f5b",
+        "fileSize": 28717143,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.17-209170009-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.17-209170008-unsigned.ipa?v=ee2a5011",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.17-209170008-unsigned.ipa"
+          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.17-209170009-unsigned.ipa?v=17adfdb6",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.17-209170009-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.17 (Build 209170008) · 稳定版（未签名自签包） · 3D 渲染自愈与甲板跟手优化 · commit a79560a71230",
-        "publishedAt": "2026-12-26T09:35:19Z"
+        "changelog": "Qiri+ iOS v2.9.17 (Build 209170009) · 稳定版（未签名自签包） · 小组件新增点击加载态、车控与刷新日志及震动反馈 · commit ae59bc2cd0c4",
+        "publishedAt": "2026-12-26T13:23:03Z"
       },
       "minSupportedVersionName": "2.9.17",
       "minSupportedVersionCode": 209170008,
