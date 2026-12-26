@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T13:23:03Z",
+  "updatedAt": "2026-12-26T14:04:03Z",
   "android": {
     "stable": {
       "latest": {
         "versionName": "2.9.17",
-        "versionCode": 209170009,
-        "sha256": "38cffeba3a072e732125920b32aeed8a1c2c4930076bbb2a83f66dbed8937f6b",
-        "fileSize": 5651889,
+        "versionCode": 209170010,
+        "sha256": "554b10a3b9f99e3d9b1c5b1d1179fc7ca4e76fdb71ef660b0e6d2a2ce6a096ef",
+        "fileSize": 5773664,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=38cffeba",
+          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=554b10a3",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk"
         ],
-        "changelog": "Qiri+ v2.9.17 (Build 209170009) · 稳定版 · 小组件新增点击加载态、车控与刷新日志及震动反馈 · commit ae59bc2cd0c4",
-        "publishedAt": "2026-12-26T13:23:03Z"
+        "changelog": "Qiri+ v2.9.17 (Build 209170010) · 稳定版 · 新增生物识别替代控车 PIN 码验证（仅开启 PIN 码时可用，关闭 PIN 码需手动输入 6 位密码）；修复 iOS 桌面小组件点击按钮直接跳转 App 的问题 · commit 33d4d4c38846",
+        "publishedAt": "2026-12-26T14:04:03Z"
       },
       "minSupportedVersionName": "2.9.17",
       "minSupportedVersionCode": 209170008,
@@ -45,16 +45,16 @@
     "stable": {
       "latest": {
         "versionName": "2.9.17",
-        "versionCode": 209170009,
-        "sha256": "17adfdb6478c80eea3c60a0be547c2640ee609fb78be18cec405c45cd28f4f5b",
-        "fileSize": 28717143,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.17-209170009-unsigned.ipa",
+        "versionCode": 209170010,
+        "sha256": "f1079c548c25dcfff740b7ae8baed6803803df04ef37ce4d19f9a183ab5819f7",
+        "fileSize": 28742026,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.17-209170010-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.17-209170009-unsigned.ipa?v=17adfdb6",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.17-209170009-unsigned.ipa"
+          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.17-209170010-unsigned.ipa?v=f1079c54",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.17-209170010-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.17 (Build 209170009) · 稳定版（未签名自签包） · 小组件新增点击加载态、车控与刷新日志及震动反馈 · commit ae59bc2cd0c4",
-        "publishedAt": "2026-12-26T13:23:03Z"
+        "changelog": "Qiri+ iOS v2.9.17 (Build 209170010) · 稳定版（未签名自签包） · 新增生物识别替代控车 PIN 码验证（仅开启 PIN 码时可用，关闭 PIN 码需手动输入 6 位密码）；修复 iOS 桌面小组件点击按钮直接跳转 App 的问题 · commit 33d4d4c38846",
+        "publishedAt": "2026-12-26T14:04:03Z"
       },
       "minSupportedVersionName": "2.9.17",
       "minSupportedVersionCode": 209170008,
