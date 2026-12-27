@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T04:53:11Z",
+  "updatedAt": "2026-12-27T13:46:47Z",
   "android": {
     "stable": {
       "latest": {
@@ -24,16 +24,16 @@
     "beta": {
       "latest": {
         "versionName": "2.9.18",
-        "versionCode": 209180001,
-        "sha256": "a549dd2f60e1c7d223a4432fd5bdb3618380977246b05fa5668b5523fc14f2c0",
-        "fileSize": 5746690,
+        "versionCode": 209180002,
+        "sha256": "5da54549447765ffe5fd49c7470b23c8696c6daa7d70231e9fd33408f6f49ea6",
+        "fileSize": 5746710,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=a549dd2f",
+          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=5da54549",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk"
         ],
-        "changelog": "Qiri+ v2.9.18 (Build 209180001) · 测试版 · 内置 iOS 中文字体彻底修复界面乱码与字形错位，优化各端稳定性与小组件体验 · commit d2c9fb2ba83f",
-        "publishedAt": "2026-12-27T04:53:11Z"
+        "changelog": "Qiri+ v2.9.18 (Build 209180002) · 测试版 · iOS 行程与电子围栏地图切换为原生 MapKit，修复 3D 上下文恢复后背景变黑及瑞虎8 PRO 车型匹配 · commit d2c9fb2ba83f",
+        "publishedAt": "2026-12-27T13:46:47Z"
       },
       "minSupportedVersionName": "2.9.18",
       "minSupportedVersionCode": 209180001,
@@ -64,16 +64,16 @@
     "beta": {
       "latest": {
         "versionName": "2.9.18",
-        "versionCode": 209180001,
-        "sha256": "fa1108f0ebaca46961172170f8caad83903769e86145443f817071f4fc2da2a1",
-        "fileSize": 32266902,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.18-209180001-beta-unsigned.ipa",
+        "versionCode": 209180002,
+        "sha256": "5b69c441971a2f0f4fb0f1da52232550fbfa006b2c76cbaa2ed539a0c5d26a56",
+        "fileSize": 32301843,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.18-209180002-beta-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.18-209180001-beta-unsigned.ipa?v=fa1108f0",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.18-209180001-beta-unsigned.ipa"
+          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.18-209180002-beta-unsigned.ipa?v=5b69c441",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.18-209180002-beta-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.18 (Build 209180001) · 测试版（未签名自签包） · 内置 iOS 中文字体彻底修复界面乱码与字形错位，优化各端稳定性与小组件体验 · commit d2c9fb2ba83f",
-        "publishedAt": "2026-12-27T04:53:11Z"
+        "changelog": "Qiri+ iOS v2.9.18 (Build 209180002) · 测试版（未签名自签包） · iOS 行程与电子围栏地图切换为原生 MapKit，修复 3D 上下文恢复后背景变黑及瑞虎8 PRO 车型匹配 · commit d2c9fb2ba83f",
+        "publishedAt": "2026-12-27T13:46:47Z"
       },
       "minSupportedVersionName": "2.9.18",
       "minSupportedVersionCode": 209180001,
