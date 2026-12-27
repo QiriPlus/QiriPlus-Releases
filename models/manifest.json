@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-27",
   "cdnBase": "https://dl.flik6.net/models",
   "defaultModelKey": "arrizo8",
   "models": {
@@ -47,14 +47,21 @@
       "vehicleTypeIds": [],
       "seriesCodes": [
         "T1D",
-        "T1E"
+        "T1E",
+        "T18",
+        "T18FL",
+        "T18FL3"
       ],
       "aliases": [
         "瑞虎8",
         "tiggo8",
         "tiggo 8",
         "t1d",
-        "t1e"
+        "t1e",
+        "瑞虎8 PRO",
+        "t18",
+        "t18fl",
+        "t18fl3"
       ]
     }
   }
