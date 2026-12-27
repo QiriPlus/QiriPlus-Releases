@@ -1,83 +1,83 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-26T16:58:45Z",
+  "updatedAt": "2026-12-27T04:53:11Z",
   "android": {
     "stable": {
       "latest": {
-        "versionName": "2.9.17",
-        "versionCode": 209170011,
-        "sha256": "9daee980761564943c060d1f69be41ae7c64620e7254eae6f74468955e6403b7",
-        "fileSize": 5773657,
+        "versionName": "2.9.18",
+        "versionCode": 209180001,
+        "sha256": "8e61338ed179c106aaa793de8e41addb93a0cc3541f8f5ecc6cfdb0cbe8a67bc",
+        "fileSize": 5746710,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=9daee980",
+          "https://dl.flik6.net/android/stable/QiriPlus-release.apk?v=8e61338e",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-release.apk"
         ],
-        "changelog": "Qiri+ v2.9.17 (Build 209170011) · 稳定版 · 修复 iOS 桌面小组件点击车控与刷新按钮无即时加载反馈的问题，改为点击瞬间显示加载指示器与高亮态，并修复侧载环境下小组件状态提示同步 · commit 04b8663ed89b",
-        "publishedAt": "2026-12-26T14:34:01Z"
+        "changelog": "Qiri+ v2.9.18 (Build 209180001) · 稳定版 · 内置 iOS 中文字体彻底修复界面乱码与字形错位，优化各端稳定性与小组件体验 · commit d2c9fb2ba83f",
+        "publishedAt": "2026-12-27T04:53:11Z"
       },
-      "minSupportedVersionName": "2.9.17",
-      "minSupportedVersionCode": 209170008,
-      "forceUpdateNotice": "3D 渲染自愈与甲板跟手优化，请立即更新至 v2.9.17 (Build 209170008)",
+      "minSupportedVersionName": "2.9.18",
+      "minSupportedVersionCode": 209180001,
+      "forceUpdateNotice": "内置 iOS 中文字体彻底修复界面乱码与字形错位，优化各端稳定性与小组件体验，请立即更新至 v2.9.18 (Build 209180001)",
       "forceUpdate": true
     },
     "beta": {
       "latest": {
-        "versionName": "2.9.17",
-        "versionCode": 209170013,
-        "sha256": "0e4a0786493d62b90269fe86e84caaa1f50c1b37928506a47b6a47bf7d626290",
-        "fileSize": 5779586,
+        "versionName": "2.9.18",
+        "versionCode": 209180001,
+        "sha256": "a549dd2f60e1c7d223a4432fd5bdb3618380977246b05fa5668b5523fc14f2c0",
+        "fileSize": 5746690,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=0e4a0786",
+          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=a549dd2f",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk"
         ],
-        "changelog": "Qiri+ v2.9.17 (Build 209170013) · 测试版 · 优化小组件刷新图标，移除多余文案与状态圆点，车控按钮改为细竖线分隔，并新增极简续航纯数据展示小组件 · commit d2c9fb2ba83f",
-        "publishedAt": "2026-12-26T16:58:45Z"
+        "changelog": "Qiri+ v2.9.18 (Build 209180001) · 测试版 · 内置 iOS 中文字体彻底修复界面乱码与字形错位，优化各端稳定性与小组件体验 · commit d2c9fb2ba83f",
+        "publishedAt": "2026-12-27T04:53:11Z"
       },
-      "minSupportedVersionName": "2.9.17",
-      "minSupportedVersionCode": 209170008,
-      "forceUpdateNotice": "3D 渲染自愈与甲板跟手优化，请立即更新至 v2.9.17 (Build 209170008)",
+      "minSupportedVersionName": "2.9.18",
+      "minSupportedVersionCode": 209180001,
+      "forceUpdateNotice": "内置 iOS 中文字体彻底修复界面乱码与字形错位，优化各端稳定性与小组件体验，请立即更新至 v2.9.18 (Build 209180001)",
       "forceUpdate": true
     }
   },
   "ios": {
     "stable": {
       "latest": {
-        "versionName": "2.9.17",
-        "versionCode": 209170011,
-        "sha256": "a5e9342f448db511b382f14c3c893811b85fc4b03a1fbafeff4ad2e6d8fdf22c",
-        "fileSize": 28751900,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.17-209170011-unsigned.ipa",
+        "versionName": "2.9.18",
+        "versionCode": 209180001,
+        "sha256": "b19d2f9e2a38c2ed0ad0f4bc6c815c5264ea90b8d313b13bf1a073093265f07b",
+        "fileSize": 32266597,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.18-209180001-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.17-209170011-unsigned.ipa?v=a5e9342f",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.17-209170011-unsigned.ipa"
+          "https://dl.flik6.net/ios/stable/QiriPlus-2.9.18-209180001-unsigned.ipa?v=b19d2f9e",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-latest/QiriPlus-2.9.18-209180001-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.17 (Build 209170011) · 稳定版（未签名自签包） · 修复 iOS 桌面小组件点击车控与刷新按钮无即时加载反馈的问题，改为点击瞬间显示加载指示器与高亮态，并修复侧载环境下小组件状态提示同步 · commit 04b8663ed89b",
-        "publishedAt": "2026-12-26T14:34:01Z"
+        "changelog": "Qiri+ iOS v2.9.18 (Build 209180001) · 稳定版（未签名自签包） · 内置 iOS 中文字体彻底修复界面乱码与字形错位，优化各端稳定性与小组件体验 · commit d2c9fb2ba83f",
+        "publishedAt": "2026-12-27T04:53:11Z"
       },
-      "minSupportedVersionName": "2.9.17",
-      "minSupportedVersionCode": 209170008,
-      "forceUpdateNotice": "3D 渲染自愈与甲板跟手优化，请立即更新至 v2.9.17 (Build 209170008)",
+      "minSupportedVersionName": "2.9.18",
+      "minSupportedVersionCode": 209180001,
+      "forceUpdateNotice": "内置 iOS 中文字体彻底修复界面乱码与字形错位，优化各端稳定性与小组件体验，请立即更新至 v2.9.18 (Build 209180001)",
       "forceUpdate": true
     },
     "beta": {
       "latest": {
-        "versionName": "2.9.17",
-        "versionCode": 209170013,
-        "sha256": "f43f2829723a8db05b62a7cba57310fc3e7429db98908bab5b9bf3ae1e253afb",
-        "fileSize": 28776516,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.17-209170013-beta-unsigned.ipa",
+        "versionName": "2.9.18",
+        "versionCode": 209180001,
+        "sha256": "fa1108f0ebaca46961172170f8caad83903769e86145443f817071f4fc2da2a1",
+        "fileSize": 32266902,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.18-209180001-beta-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.17-209170013-beta-unsigned.ipa?v=f43f2829",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.17-209170013-beta-unsigned.ipa"
+          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.18-209180001-beta-unsigned.ipa?v=fa1108f0",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.18-209180001-beta-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.17 (Build 209170013) · 测试版（未签名自签包） · 优化小组件刷新图标，移除多余文案与状态圆点，车控按钮改为细竖线分隔，并新增极简续航纯数据展示小组件 · commit d2c9fb2ba83f",
-        "publishedAt": "2026-12-26T16:58:45Z"
+        "changelog": "Qiri+ iOS v2.9.18 (Build 209180001) · 测试版（未签名自签包） · 内置 iOS 中文字体彻底修复界面乱码与字形错位，优化各端稳定性与小组件体验 · commit d2c9fb2ba83f",
+        "publishedAt": "2026-12-27T04:53:11Z"
       },
-      "minSupportedVersionName": "2.9.17",
-      "minSupportedVersionCode": 209170008,
-      "forceUpdateNotice": "3D 渲染自愈与甲板跟手优化，请立即更新至 v2.9.17 (Build 209170008)",
+      "minSupportedVersionName": "2.9.18",
+      "minSupportedVersionCode": 209180001,
+      "forceUpdateNotice": "内置 iOS 中文字体彻底修复界面乱码与字形错位，优化各端稳定性与小组件体验，请立即更新至 v2.9.18 (Build 209180001)",
       "forceUpdate": true
     }
   }
