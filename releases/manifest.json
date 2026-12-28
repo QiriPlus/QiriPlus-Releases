@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T14:14:43Z",
+  "updatedAt": "2026-12-28T02:00:52Z",
   "android": {
     "stable": {
       "latest": {
@@ -24,16 +24,16 @@
     "beta": {
       "latest": {
         "versionName": "2.9.18",
-        "versionCode": 209180003,
-        "sha256": "c8f2bde0d56984472c6d65706bbd87b5d663f04e6e48cb4a596d4b27b64ad7f1",
-        "fileSize": 5746708,
+        "versionCode": 209180004,
+        "sha256": "621b85813b5a47246b03791e8f4bcbfb6eb7d2d5cd22588a83774e5ed81bde7e",
+        "fileSize": 5746698,
         "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk",
         "downloadUrls": [
-          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=c8f2bde0",
+          "https://dl.flik6.net/android/beta/QiriPlus-beta.apk?v=621b8581",
           "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-beta.apk"
         ],
-        "changelog": "Qiri+ v2.9.18 (Build 209180003) · 测试版 · iOS 行程与电子围栏地图切换原生 Apple MapKit 并校准 GCJ-02 坐标，修复 3D 上下文恢复后背景变黑及瑞虎8 PRO 车型匹配 · commit d2c9fb2ba83f",
-        "publishedAt": "2026-12-27T14:14:43Z"
+        "changelog": "Qiri+ v2.9.18 (Build 209180004) · 测试版 · 优化蓝牙无感靠近秒解与PHEV/EV离车自动上锁、新增T-Box能力画像与阶段状态机、优化3D场景物理一致性与弱信号退避 · commit de6c31b39566",
+        "publishedAt": "2026-12-28T02:00:52Z"
       },
       "minSupportedVersionName": "2.9.18",
       "minSupportedVersionCode": 209180001,
@@ -64,16 +64,16 @@
     "beta": {
       "latest": {
         "versionName": "2.9.18",
-        "versionCode": 209180003,
-        "sha256": "0c0c3ea2a207f694aab9ac67eca6ef5c93fd0d671cf8446787f2458a6e007d60",
-        "fileSize": 32298541,
-        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.18-209180003-beta-unsigned.ipa",
+        "versionCode": 209180004,
+        "sha256": "93d84f6016033275d91e4ac41d989c141f4e0899e598e81291aed7c26dcffc8e",
+        "fileSize": 32339999,
+        "downloadUrl": "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.18-209180004-beta-unsigned.ipa",
         "downloadUrls": [
-          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.18-209180003-beta-unsigned.ipa?v=0c0c3ea2",
-          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.18-209180003-beta-unsigned.ipa"
+          "https://dl.flik6.net/ios/beta/QiriPlus-2.9.18-209180004-beta-unsigned.ipa?v=93d84f60",
+          "https://github.com/QiriPlus/QiriPlus-Releases/releases/download/qiriplus-beta/QiriPlus-2.9.18-209180004-beta-unsigned.ipa"
         ],
-        "changelog": "Qiri+ iOS v2.9.18 (Build 209180003) · 测试版（未签名自签包） · iOS 行程与电子围栏地图切换原生 Apple MapKit 并校准 GCJ-02 坐标，修复 3D 上下文恢复后背景变黑及瑞虎8 PRO 车型匹配 · commit d2c9fb2ba83f",
-        "publishedAt": "2026-12-27T14:14:43Z"
+        "changelog": "Qiri+ iOS v2.9.18 (Build 209180004) · 测试版（未签名自签包） · 优化蓝牙无感靠近秒解与PHEV/EV离车自动上锁、新增T-Box能力画像与阶段状态机、优化3D场景物理一致性与弱信号退避 · commit de6c31b39566",
+        "publishedAt": "2026-12-28T02:00:52Z"
       },
       "minSupportedVersionName": "2.9.18",
       "minSupportedVersionCode": 209180001,
