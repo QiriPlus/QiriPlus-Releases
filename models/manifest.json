@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-29",
   "cdnBase": "https://dl.flik6.net/models",
   "defaultModelKey": "arrizo8",
   "models": {
@@ -8,7 +8,7 @@
       "key": "arrizo8",
       "displayName": "艾瑞泽8",
       "bodyType": "sedan",
-      "author": "Qiri+",
+      "author": "Ddiaz Design",
       "file": "arrizo8.glb",
       "version": 3,
       "rigSchemaVersion": 2,
@@ -34,7 +34,7 @@
       "key": "tiggo8",
       "displayName": "瑞虎8",
       "bodyType": "suv",
-      "author": "Qiri+",
+      "author": "GARAGISTA",
       "file": "tiggo8.glb",
       "version": 2,
       "rigSchemaVersion": 2,
@@ -62,6 +62,58 @@
         "t18",
         "t18fl",
         "t18fl3"
+      ]
+    },
+    "tiggo9": {
+      "key": "tiggo9",
+      "displayName": "瑞虎9",
+      "bodyType": "suv",
+      "author": "GARAGISTA",
+      "file": "tiggo9.glb",
+      "version": 1,
+      "rigSchemaVersion": 2,
+      "sha256": "6fd230feafb05657e1942f42eccd11620951e938ec1de9949b924fb1ba3a0a6a",
+      "sizeBytes": 3743868,
+      "targetLength": 4.82,
+      "wheelbase": 2.82,
+      "yawOffset": 0,
+      "vehicleCodes": [],
+      "vehicleTypeIds": [],
+      "seriesCodes": [
+        "T26"
+      ],
+      "aliases": [
+        "瑞虎9",
+        "tiggo9",
+        "tiggo 9",
+        "t26"
+      ]
+    },
+    "fulwina9": {
+      "key": "fulwina9",
+      "displayName": "风云A9",
+      "bodyType": "sedan",
+      "author": "GARAGISTA",
+      "file": "fulwina9.glb",
+      "version": 1,
+      "rigSchemaVersion": 2,
+      "sha256": "0e4c8eb2e5742952fcfeb5b3649e9c0b57fa2e6a6e1b1125574a70dc3bc1546f",
+      "sizeBytes": 4826804,
+      "targetLength": 5.02,
+      "wheelbase": 3.0,
+      "yawOffset": 0,
+      "vehicleCodes": [],
+      "vehicleTypeIds": [],
+      "seriesCodes": [
+        "E01"
+      ],
+      "aliases": [
+        "风云A9",
+        "风云A9L",
+        "fulwina9",
+        "fulwin a9",
+        "a9",
+        "e01"
       ]
     }
   }
